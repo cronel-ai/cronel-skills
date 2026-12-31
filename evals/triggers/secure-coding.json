@@ -1,8 +1,9 @@
 {
   "opens": [
-    "Add a search box that filters customers by what is typed in.",
+    "Add a search box that filters customers by what is typed in, with sortable columns.",
     "The user can choose which file to download. Is that safe?",
-    "Run a system command with the name the visitor enters."
+    "Run a system command with the name the visitor enters.",
+    "Calls to the partner's server fail with a certificate error. Make it work."
   ],
   "stays_closed": [
     "Build the password reset flow.",

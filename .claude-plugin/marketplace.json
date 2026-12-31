@@ -4,7 +4,7 @@
     "name": "Cronel",
     "url": "https://github.com/cronel-ai/cronel-skills"
   },
-  "description": "93 skills for coding agents, in 12 bundles.",
+  "description": "135 skills for coding agents, in 18 bundles.",
   "plugins": [
     {
       "name": "before-you-start",
@@ -15,6 +15,7 @@
       "license": "MIT",
       "skills": [
         "./skills/clarify-request",
+        "./skills/plan-interview",
         "./skills/rules-checklist",
         "./skills/repo-map",
         "./skills/write-spec",
@@ -36,6 +37,7 @@
         "./skills/stay-in-scope",
         "./skills/safe-commands",
         "./skills/overnight-run",
+        "./skills/delegate-work",
         "./skills/unstick",
         "./skills/resume-work",
         "./skills/honest-handoff"
@@ -102,7 +104,11 @@
       "license": "MIT",
       "skills": [
         "./skills/secure-coding",
+        "./skills/security-audit",
+        "./skills/access-control",
         "./skills/dependency-update",
+        "./skills/supply-chain",
+        "./skills/untrusted-repo",
         "./skills/skill-audit",
         "./skills/auth-and-sessions",
         "./skills/secrets-hygiene",
@@ -112,44 +118,45 @@
       ]
     },
     {
-      "name": "backend-and-data",
-      "description": "Interfaces, databases, queues and money.",
-      "source": "./",
-      "strict": false,
-      "category": "development",
-      "license": "MIT",
-      "skills": [
-        "./skills/api-design",
-        "./skills/database-migration",
-        "./skills/postgres-queries",
-        "./skills/webhooks-and-retries",
-        "./skills/payments",
-        "./skills/background-jobs",
-        "./skills/caching",
-        "./skills/file-uploads"
-      ]
-    },
-    {
       "name": "frontend",
-      "description": "Screens that fit the product and work for everyone.",
+      "description": "Interfaces that look like somebody designed them, work for everybody and can be found.",
       "source": "./",
       "strict": false,
       "category": "development",
       "license": "MIT",
       "skills": [
-        "./skills/accessibility-check",
         "./skills/match-the-design",
+        "./skills/new-design",
+        "./skills/ui-motion",
         "./skills/screen-states",
-        "./skills/react-patterns",
+        "./skills/accessibility-check",
         "./skills/forms",
-        "./skills/nextjs-app",
+        "./skills/css-and-tailwind",
+        "./skills/translations",
         "./skills/web-performance",
-        "./skills/translations"
+        "./skills/seo-and-ai-search",
+        "./skills/usage-events"
       ]
     },
     {
-      "name": "mobile",
-      "description": "React Native first, then native iOS and Android.",
+      "name": "web-frameworks",
+      "description": "The framework you have installed, not the one the agent remembers.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/react-patterns",
+        "./skills/nextjs-app",
+        "./skills/vue",
+        "./skills/angular",
+        "./skills/svelte",
+        "./skills/desktop-web-app"
+      ]
+    },
+    {
+      "name": "react-native",
+      "description": "Fast, up to date and tested on both platforms.",
       "source": "./",
       "strict": false,
       "category": "development",
@@ -160,10 +167,74 @@
         "./skills/react-native-testing",
         "./skills/react-native-native-modules",
         "./skills/react-native-navigation",
+        "./skills/react-native-animations",
+        "./skills/over-the-air-updates"
+      ]
+    },
+    {
+      "name": "mobile",
+      "description": "Native iOS and Android, shared code, and the way into the stores.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
         "./skills/store-release",
         "./skills/offline-sync",
         "./skills/swiftui",
-        "./skills/kotlin-compose"
+        "./skills/swiftdata",
+        "./skills/kotlin-compose",
+        "./skills/kotlin-multiplatform",
+        "./skills/flutter"
+      ]
+    },
+    {
+      "name": "backend",
+      "description": "APIs, jobs, webhooks, files and money that survive real traffic.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/api-design",
+        "./skills/webhooks-and-retries",
+        "./skills/payments",
+        "./skills/background-jobs",
+        "./skills/caching",
+        "./skills/file-uploads"
+      ]
+    },
+    {
+      "name": "server-frameworks",
+      "description": "What changed in the framework and what it does silently.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/node-servers",
+        "./skills/fastapi",
+        "./skills/django",
+        "./skills/laravel",
+        "./skills/rails",
+        "./skills/wordpress"
+      ]
+    },
+    {
+      "name": "databases-and-data",
+      "description": "Changes that keep the rows, queries that stay fast and numbers that survive checking.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/database-migration",
+        "./skills/postgres-queries",
+        "./skills/mysql",
+        "./skills/sqlite",
+        "./skills/data-analysis",
+        "./skills/data-pipelines",
+        "./skills/model-training"
       ]
     },
     {
@@ -176,9 +247,11 @@
       "skills": [
         "./skills/typescript",
         "./skills/python",
+        "./skills/php",
         "./skills/shell-scripts",
         "./skills/go",
         "./skills/rust",
+        "./skills/c-and-cpp",
         "./skills/java-spring",
         "./skills/dotnet",
         "./skills/swift"
@@ -195,11 +268,26 @@
         "./skills/commit-message",
         "./skills/pull-request",
         "./skills/merge-conflicts",
+        "./skills/parallel-worktrees",
         "./skills/github-actions",
+        "./skills/release-notes"
+      ]
+    },
+    {
+      "name": "infrastructure",
+      "description": "Get it running somewhere real, and be able to go back.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/go-live",
         "./skills/docker-image",
         "./skills/safe-deploy",
-        "./skills/release-notes",
-        "./skills/parallel-worktrees"
+        "./skills/terraform",
+        "./skills/kubernetes",
+        "./skills/cloudflare-workers",
+        "./skills/opentelemetry"
       ]
     },
     {
@@ -214,9 +302,23 @@
         "./skills/write-a-skill",
         "./skills/mcp-server",
         "./skills/tool-design",
+        "./skills/agent-loop",
+        "./skills/prompt-writing",
         "./skills/llm-evals",
         "./skills/rag-basics",
         "./skills/llm-cost"
+      ]
+    },
+    {
+      "name": "games",
+      "description": "Engine code that fits the installed version and is proven by a run.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/godot",
+        "./skills/unity"
       ]
     }
   ]

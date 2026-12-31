@@ -72,6 +72,7 @@ val showButton by remember { computedStateOf { listState.firstVisibleItemIndex >
 - The key comes from the data. An index or `hashCode()` moves state to the wrong row after a change.
 - Do not nest a list that scrolls in the same direction. Use one list with several `item` and `items` blocks.
 - A row that is 0 high until its image has loaded makes the list compose far too many rows. Give it a fixed size.
+- To count what people saw, or to start a video, use `Modifier.onVisibilityChanged(minDurationMs = 500, minFractionVisible = 0.5f) { visible -> … }`, placed before `padding`. An effect in the row can also run for rows prepared off screen.
 - Rows should read only their own data. Passing the whole screen state into each row updates all of them.
 - State inside a row is gone when it leaves the screen, unless it is saved. Keep selection and open rows in the state of the screen.
 

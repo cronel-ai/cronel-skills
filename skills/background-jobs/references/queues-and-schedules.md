@@ -1,6 +1,6 @@
 # Queues and schedules: defaults that surprise
 
-Look at the version the project uses before you rely on one of these.
+Look at the version the project uses before you rely on one of these. Celery, BullMQ, Laravel, Rails and Django are in `references/framework-queues.md`.
 
 ## Queues
 
@@ -8,9 +8,6 @@ Look at the version the project uses before you rely on one of these.
 |---|---|
 | Amazon SQS | Visibility time-out is 30 seconds by default and can be extended to 12 hours at most, counted from the first receive. FIFO queues drop duplicates only within five minutes |
 | SQS dead-letter | On standard queues the message keeps its original age. Give the dead-letter queue a longer retention than the source, or messages vanish before anyone looks |
-| Celery | By default a task is confirmed before it runs: a crash loses it. `acks_late=True` turns this round, and then the task has to stand a second run. When the process is killed, it still counts as confirmed unless `task_reject_on_worker_lost` is set |
-| Celery with Redis | Visibility time-out is one hour. A task with a `countdown` or `eta` beyond that is delivered again and again. Use a periodic task that looks for due rows |
-| BullMQ | A job that keeps the CPU busy blocks the lock renewal, counts as stalled and is started a second time. Move such work to a separate process |
 
 ### A queue in PostgreSQL
 

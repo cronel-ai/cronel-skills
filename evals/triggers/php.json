@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Since the host moved us to 8.6, customers are logged out when they come back from the payment page.",
+    "This old contact script builds its SQL with the values from $_POST, please make it safe.",
+    "composer says our library needs a newer version, and the log is full of deprecation notices like curl_close.",
+    "The upload script gets an empty $_FILES when somebody sends a big picture."
+  ],
+  "stays_closed": [
+    "Add a queued job in our Laravel app that sends the invoice.",
+    "The Elementor widget in our WordPress theme no longer shows in the editor."
+  ]
+}

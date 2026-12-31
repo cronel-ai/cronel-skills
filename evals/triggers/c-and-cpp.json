@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "This parser crashes with a segfault, but only in the release build. Find out why.",
+    "Review my .cpp file, I keep pointers to the elements of a std::vector.",
+    "The old library no longer builds since we moved to GCC 15.",
+    "Set up CMake so that our tests run with AddressSanitizer."
+  ],
+  "stays_closed": [
+    "Cargo says cannot borrow as mutable more than once. Help me fix it.",
+    "Our .NET service throws a NullReferenceException on startup."
+  ]
+}

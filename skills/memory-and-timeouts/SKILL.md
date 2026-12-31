@@ -3,7 +3,7 @@ name: memory-and-timeouts
 description: Gives every call a time-out and every queue, cache and upload a limit, releases listeners and handles, and shows how to find a leak. Use it when something hangs, memory keeps growing, or you add a network call, a cache, a queue, a timer or a child process.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Memory and time-outs

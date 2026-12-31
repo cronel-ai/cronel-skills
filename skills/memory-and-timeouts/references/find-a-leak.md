@@ -13,6 +13,7 @@ Taking a heap snapshot stops the program and can need as much memory again. On a
 | Go memory | `net/http/pprof`, then `go tool pprof -diff_base first.pb.gz second.pb.gz` |
 | Go goroutines | `/debug/pprof/goroutineleak` names those that can never go on (1.27; an experiment in 1.26). Before that, compare two `goroutine` profiles |
 | Java | `jcmd <pid> GC.class_histogram` twice; `jcmd <pid> GC.heap_dump file.hprof` for the holders |
+| .NET | `dotnet-counters monitor -p <pid>` shows whether the heap grows. `dotnet-gcdump collect -p <pid>` twice, then compare the two `dotnet-gcdump report` lists. It forces a full collection, which can stop the program for a while. `dotnet-dump` for the holders (`gcroot`) |
 | Open files | `lsof -p <pid>`, before and after |
 
 ## Usual holders

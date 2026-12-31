@@ -24,6 +24,8 @@ A changed ConfigMap or Secret alone starts no rollout. Give each version a new n
 | `terminationGracePeriodSeconds` | 30 | Includes the `preStop` hook. Longer requests are cut |
 | `revisionHistoryLimit` | 10 | At 0 there is nothing to go back to |
 
+**With an autoscaler, leave `spec.replicas` out of the manifest.** Otherwise each deploy sets the number back, in the middle of the load. But do not simply delete the line: the next apply then drops the Deployment to one pod. With ordinary `kubectl apply`, first take it out with `kubectl apply edit-last-applied deployment/api` (opens an editor), and only then out of the file.
+
 ## Three probes, three questions
 
 - **Readiness:** can this pod serve requests now? If not, it gets no traffic but stays alive.

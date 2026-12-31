@@ -25,11 +25,24 @@ Often the job summary is enough, and the second workflow is not needed: `cat res
 
 For labels or greetings, `pull_request_target` without any checkout is fine once the policy allows it.
 
+## Commands in comments
+
+Anybody can write `/deploy` under a pull request of a public repository, and `issue_comment` starts with your secrets. Check who wrote it, in the `if:` of the job:
+
+```yaml
+if: >-
+  github.event.issue.pull_request &&
+  startsWith(github.event.comment.body, '/deploy') &&
+  contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association)
+```
+
+`CONTRIBUTOR` is not enough: it only means that something by this person was merged once. `MEMBER` is anybody in the organization; leave it out if that is too wide. The author can also push new code between the comment and the run, so name the commit in the command and check out exactly that one.
+
 ## More openings
 
 - **Values in `$GITHUB_ENV` and `$GITHUB_OUTPUT`:** a line break in foreign text adds another variable. Do not write foreign text there.
 - **Self-hosted runners** on a public repository: a stranger's code stays on your machine after the job. Use hosted runners for public repositories.
-- **Cloud keys:** use OpenID Connect with `id-token: write` in the one job that needs it, and limit the trust to the repository and the branch or environment. Then there is no long-lived key to steal.
+- **Cloud keys:** use OpenID Connect with `id-token: write` in the one job that needs it, and limit the trust to the repository and the branch or environment. Then there is no long-lived key to steal. Repositories created, renamed or transferred after 15 July 2026 send a subject with numbers in it: `repo:OWNER@ID/REPO@ID:ref:refs/heads/main`. A rule copied from an older repository refuses them. Print the subject once and take it from there; do not help yourself with a `*`.
 - **Production secrets** belong in an environment with required reviewers, not in the repository.
 - **`secrets: inherit`** hands every secret to the called workflow. Name the ones it needs.
 - A secret in changed form, such as base64, is not hidden in the log. Hide it with `::add-mask::`.

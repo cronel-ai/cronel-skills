@@ -20,10 +20,11 @@ Nested Loop  (cost=0.42..8123.10 rows=12 width=64) (actual time=0.05..412.33 row
 | `Nested Loop` with a very high `loops` | One lookup per row | Fix the estimate; an index on the inner side |
 | `Sort Method: external merge  Disk:` | The sort did not fit in memory | An index in the wanted order; fewer or narrower rows; `work_mem` for this query |
 | `Heap Fetches` high in an `Index Only Scan` | It went to the table anyway | `vacuum table_name` |
-| `Index Cond` lacks a column that is in `Filter` | The index does not cover that condition | Another column order |
+| `Index Cond` lacks a column that is in `Filter` | The index does not cover that condition | Another column order. From 18 on, an index on `(a, b)` can serve `where b = 5` too, if `a` has few different values; many `Index Searches` show that it does not pay |
 
 Notes:
 
+- From version 18 on, `analyze` shows `buffers` by itself, rows per loop with decimals, and `Index Searches`. In 19 compiling at run time (`jit`) is off by default.
 - `buffers` counts pages of 8 kB. `read` came from outside PostgreSQL's cache, `hit` from it. Run the query twice and compare the second runs.
 - A prepared statement may switch to a plan that ignores the values. When the program is slow and `psql` is fast, test with `prepare` and `execute`, or set `plan_cache_mode = force_custom_plan` for the session.
 - On a small table PostgreSQL picks a `Seq Scan` even when a good index exists. That is not a fault of the index.

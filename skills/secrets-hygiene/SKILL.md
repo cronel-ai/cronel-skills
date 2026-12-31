@@ -3,7 +3,7 @@ name: secrets-hygiene
 description: Keeps passwords, keys and tokens out of code, commits, logs, images and browser bundles, and handles one that leaked. Use it when you add an API key or environment variable, set up CI or a container, or find a secret where it should not be.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Secrets hygiene
@@ -17,7 +17,7 @@ A secret that others could read is no longer secret, even if you delete it a min
    # right: is it set, which names exist, which files match
    [ -n "$API_KEY" ] && echo set || echo missing
    grep -oE '^(export )?[A-Z_][A-Z0-9_]*=' .env
-   git grep -lE 'sk_live_|BEGIN [A-Z ]*PRIVATE KEY'
+   git grep -lE '[sr]k_(org_)?live_|BEGIN [A-Z ]*PRIVATE KEY'
    ```
    Do not open a file with secrets to "have a look". Ask for the names you need.
 2. **Know the kind.** Some keys are made to be public, such as a payment provider's publishable key. The provider's documentation says which. Everything else stays on the server.
@@ -38,5 +38,7 @@ A secret that others could read is no longer secret, even if you delete it a min
 7. **Before each commit** read the list of files (`git status --short`), then scan what is staged with the project's scanner and its redact option.
 
 **Found a leaked one?** Say so now, not at the end of the task, and open `references/leaked.md`. Revoke first; the history comes second.
+
+**One exception:** malicious code ran on a machine that held the key, for example from a bad package. Some of it waits for the key to stop working and then does its damage. So first have that machine taken off the network, still running. Then revoke, from another one.
 
 Done when a redacted scan is clean, the example file names every variable, and no value appeared in your output, code or commit.

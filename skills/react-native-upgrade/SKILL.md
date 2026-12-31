@@ -3,7 +3,7 @@ name: react-native-upgrade
 description: Upgrades a React Native or Expo project one version at a time, with the native iOS and Android files, the libraries and a test on both platforms. Use it when a project has to move to a newer React Native or Expo SDK, or when a build broke after such an upgrade.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # React Native upgrade
@@ -21,7 +21,7 @@ The version number in `package.json` is the small part. Most failures come from 
    Version 4.9 accepts only React Native 0.87 to 0.89 and one Worklets version. If a library has no release for the target, stop and ask: wait, replace it or patch it.
 6. **Change the packages, then the native side.**
    - Expo without its own native folders: `npx expo install expo@^58.0.0 --fix`, then `npx expo-doctor@latest`. Generate `ios` and `android` again. Delete them only if git ignores them; if they are committed, someone may have edited them.
-   - Native folders in git: open the Upgrade Helper for the two versions and go through every file, not just the ones you know. Details in `references/native-files.md`.
+   - Native folders in git: fetch the difference between the two templates as text and go through every file, not just the ones you know. The address and the details are in `references/native-files.md`.
 7. **Build clean** on both platforms, debug and release. Old build output hides errors.
 8. **Test on both:** cold start, sign-in, a link from outside, push, keyboard, Android back, rotation, one screen per native library, and the update path: install the old store version, then the new one over it. People have data.
 
@@ -29,7 +29,7 @@ Traps:
 
 - `patch-package` patches belong to one version. Check whether each is still needed.
 - After an upgrade the old development build no longer fits. Make a new one.
-- Do not send the new JavaScript over the air to old installs. Raise the runtime version.
+- Do not send the new JavaScript over the air to old installs. Raise the runtime version; see the `over-the-air-updates` skill.
 - Do not mix in refactoring. It hides which change broke what.
 
 Done when both release builds pass the list above and you can name every line of the template diff you left out, with the reason.

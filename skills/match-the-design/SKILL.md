@@ -3,7 +3,7 @@ name: match-the-design
 description: Finds the colours, spacing, type, components and tone that a product already uses, builds the new screen from them and compares it side by side with an existing one. Use it when you add or change a page, dialog, card or component in a product that has a look, or when a screen looks generic or out of place.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Match the design
@@ -19,14 +19,12 @@ The design is already decided; it is in the code. A new screen should look as if
    <Card>                                                  // the product's own
    ```
    Take values by name, not by number: `var(--space-4)`, not `15px`. Add no font, icon set or component library.
-5. **Take out what the product does not do.** These come from habit, not from this product: a gradient, purple as accent, everything in a card with a shadow, emoji as icons, a huge centred heading in a work tool, a line under the title that repeats it, three equal boxes in a row, things that fly in. Keep one only if a neighbour has it.
+5. **Take out what the product does not do.** These come from habit, not from this product: a purple gradient, everything in a card with a shadow, emoji as icons, three equal boxes, a line under the title that repeats it, things that fly in. The newer habit is no better: cream paper with a large serif, one word of the heading in colour, small spaced capitals above it, 01/02/03 without order, a stripe on the card edge, dots without a meaning, an arrow on every link. Keep one only if a neighbour has it.
 6. **Compare pictures.** Take the new screen and a neighbour at the same width, in light and dark, and put them side by side. Go through your list from step 3. When your eye is not sure, read the numbers from the browser.
 7. **Fix or explain every difference.**
 
 For the states of the screen use the `screen-states` skill; for whether everyone can use it, the `accessibility-check` skill.
 
-If there is no design yet, ask for one product whose look the person likes. Then decide one accent colour, one font, one row of spacing steps and one corner size, put them in one file, and only then build.
-
-When the person asks for a new look, this skill does not apply. Do what they ask, and say which existing screens will now look different.
+If there is no design yet, or the person wants a new look, this skill does not apply: use the `new-design` skill, and say which screens will then look different.
 
 Done when each colour, size and component in your change comes from the product or stands on a short list of new things with a reason, and you have compared the two pictures.

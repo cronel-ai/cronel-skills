@@ -1,9 +1,9 @@
 ---
 name: docs-match-code
-description: Finds comments, README text, examples, help output and sample configuration that a change has made untrue, then corrects or deletes them. Use it when you renamed something, changed a default, a limit or a behaviour, or before you commit a finished change.
+description: Finds comments, README text, examples, help output and sample configuration that a change has made untrue, then corrects or deletes them. Use it when you renamed something, changed a default, a limit or a behaviour, when you draw or change a diagram, or before you commit a finished change.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Docs match code
@@ -23,7 +23,10 @@ A wrong comment is worse than none, because the next reader builds on it. After 
    - a comment that gives a reason: update the reason;
    - a page about something that is gone: delete it, with the links to it;
    - a changelog or a dated decision: leave the text, and add a note that says what replaced it.
+   When you reword a text, keep its facts, numbers, conditions and doubts. "May take up to an hour" must not become "takes an hour".
 6. **Run every example you touched**, copied character by character from the page into an empty folder. Compare each flag with the program's own `--help`. Start the program with the sample configuration.
+
+Before you draw or change a diagram, read `references/diagrams.md`.
 
 Examples that look tested and are not:
 
@@ -31,6 +34,6 @@ Examples that look tested and are not:
 - Rust: a doc block marked `ignore` is not compiled, and `no_run` is compiled but not run.
 - Python: `python -m doctest README.md` runs the `>>>` examples in a plain text file. The closing fence right after an expected result is read as part of it, so leave an empty line before it.
 
-Keep documents in the same commit as the code. Do not add new pages that nobody asked for; the job is to make what exists true.
+Keep documents in the same commit as the code. Do not add pages that nobody asked for.
 
 Done when a search for each old name finds only history, and every example you touched was run and gave the output that the page shows.

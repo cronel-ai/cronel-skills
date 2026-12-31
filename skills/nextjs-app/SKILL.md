@@ -3,7 +3,7 @@ name: nextjs-app
 description: Builds and fixes Next.js App Router pages with the caching model, server and client border, server functions and metadata of the installed version. Use it when you add or change a route, layout or server function in a Next.js app, see stale or missing data, or a page works in next dev and fails in next build.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Next.js App Router

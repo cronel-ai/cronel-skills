@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "We go live next week. Search the whole backend for security holes first.",
+    "I inherited this project. How safe is it?",
+    "A scanner gave us 60 warnings. Which of them are real?",
+    "Check our API for ways a customer could get at things they shouldn't, and only tell me what you can prove."
+  ],
+  "stays_closed": [
+    "Before we build the file sharing feature, what could go wrong with it?",
+    "Look over this branch before I merge it."
+  ]
+}

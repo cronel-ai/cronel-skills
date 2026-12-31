@@ -6,13 +6,13 @@ Open this when a check cannot be written in code: tone, whether a summary keeps 
 
 1. **One question per judge, with an answer from a short list.** "Does the answer state something that is not in the source? yes / no / cannot tell". A scale from 1 to 10 gives numbers that drift; two people would not agree on a 6 either.
 2. **Give it what it needs to decide:** the request, the source text, the answer, and a correct answer if you have one. A judge without the source rates how convincing the text sounds.
-3. **Describe the border cases** with two or three short examples: one clear yes, one clear no, one that is close.
+3. **Describe the border cases** with two or three short examples: one clear yes, one clear no, one that is close. These must not come from the cases you test the judge with.
 4. **Ask for the reason first, then the verdict,** in a fixed form that code can read. Count answers that cannot be read as errors of the judge, not as failures of the feature.
 5. **Allow "cannot tell"** and look at those by hand.
 
 ## Test the judge
 
-Label 30 to 50 outputs by hand, or let the person who knows the subject do it, before you see the judge's verdicts. Then compare:
+Label 30 to 50 outputs by hand, or let the person who knows the subject do it, before you see the judge's verdicts. Take care that enough bad ones are among them; add some if needed. Then compare:
 
 | | Judge: bad | Judge: good |
 |---|---|---|
@@ -20,6 +20,16 @@ Label 30 to 50 outputs by hand, or let the person who knows the subject do it, b
 | **Person: good** | false alarm | right |
 
 Look at both kinds of mistake apart. If 95% of the answers are good, a judge that always says "good" agrees 95% of the time and finds nothing. Improve the question until the missed and false ones are rare enough for the decision you have to make. Do it again when you change the judge's model or prompt.
+
+The mistakes that are left shift the result, so correct it before you report a share:
+
+```
+g = share of good answers the judge calls good
+b = share of bad answers the judge calls bad
+real share of good = (measured share + b - 1) / (g + b - 1)
+```
+
+With g = 0.9, b = 0.7 and a measured share of 78%, it is 80%. From 40 labels, g and b are rough; give a range. When g + b is near 1, the judge is guessing.
 
 ## Known biases
 

@@ -2,7 +2,8 @@
   "opens": [
     "Write a Dockerfile for this Express app that we can use in production.",
     "Our container image is 1.8 GB and takes ten minutes to build after every little change.",
-    "The container always hangs for ten seconds when I stop it, and it runs as root."
+    "The container always hangs for ten seconds when I stop it, and it runs as root.",
+    "Our compose setup lost the database after I changed the postgres version."
   ],
   "stays_closed": [
     "Set up the pipeline on GitHub that runs the tests on every push.",

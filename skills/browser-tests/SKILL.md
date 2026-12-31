@@ -3,7 +3,7 @@ name: browser-tests
 description: Writes end-to-end tests with Playwright that survive a redesign, wait for what a person sees and leave a trace when they fail. Use it when a user journey needs a test in a real browser, or when existing browser tests break with every change of the page.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Browser tests

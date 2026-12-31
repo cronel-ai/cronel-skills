@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "We have no design yet. Make a landing page for our bike repair shop.",
+    "This site looks like every other AI page. Give it some character of its own.",
+    "Redesign our home page from scratch, forget the old one.",
+    "Build the first screen of my recipe app, I want it to look special."
+  ],
+  "stays_closed": [
+    "Add a billing page that fits the rest of our dashboard.",
+    "Show me quickly whether a map or a list works better here, we throw it away afterwards."
+  ]
+}

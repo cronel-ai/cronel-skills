@@ -21,3 +21,4 @@
 | Modules API 2.0: public beta from SDK 59 | https://expo.dev/changelog/sdk-59-beta and https://docs.expo.dev/modules/v2/overview/ | SDK 59 beta | 2026-12-31 |
 | 2.0: asynchronous functions start on the JavaScript thread, `@JS(.concurrent)`, `withContext` | https://docs.expo.dev/modules/v2/reference/concurrency/ | SDK 59 beta | 2026-12-31 |
 | Exceptions: the code is made from the class name | https://docs.expo.dev/modules/v2/reference/errors/ and https://github.com/expo/expo/tree/sdk-58/packages/expo-modules-core | SDK 58, 59 beta | 2026-12-31 |
+| Views that only lay out are taken out of the native tree; `collapsable`, `collapsableChildren` | https://reactnative.dev/docs/view#collapsable and https://reactnative.dev/architecture/view-flattening | 0.89 | 2026-12-31 |

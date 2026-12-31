@@ -31,6 +31,7 @@
 ## Metadata
 
 - **Objects are replaced, not merged.** A page that sets `openGraph: { title }` loses the image and description that the layout had set. Share a base object and spread it.
+- **What a page does not set, it inherits.** With `alternates: { canonical: '/' }` in the root layout, every page without its own names the home page as its original. Set `canonical` in each page, not in the layout.
 - Set `metadataBase` in the root layout, or relative share images point to the wrong host.
 - `generateMetadata` and the page often need the same row. `fetch` is shared within one render; wrap a database call in React's `cache()`.
 - For a page rendered on request, metadata may arrive after the first content; known crawlers get it in the head. Check with the crawler's name: `curl -A Twitterbot …`.

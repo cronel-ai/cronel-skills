@@ -19,3 +19,5 @@
 | Externally managed environments | https://peps.python.org/pep-0668/ | final | 2026-12-31 |
 | Lint rules for the traps: B006, S113, DTZ003, RUF006, ASYNC210, PLW1510 | https://docs.astral.sh/ruff/rules/ | 0.17 | 2026-12-31 |
 | `Path` with an absolute part, `re.match` and the last newline, `\d` and other scripts, `Decimal(0.1)` | tried on 3.14.2 | 3.14.2 | 2026-12-31 |
+| `httpx2` continues `httpx`; Python 3.11 or later; both still get releases | https://pypi.org/project/httpx2/ , https://pypi.org/project/httpx/ | 2.18.4, 0.29.0 | 2026-12-31 |
+| The test client is built on `httpx2`, plain `httpx` is deprecated there | https://www.starlette.io/testclient/ | 1.11 | 2026-12-31 |

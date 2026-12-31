@@ -16,9 +16,17 @@ Do not mix an upgrade with another task. Order: newest 3.5 first and remove ever
 | `com.fasterxml.jackson.databind.ObjectMapper` | Jackson 3: `tools.jackson.databind.json.JsonMapper`. The annotations stay in `com.fasterxml.jackson.annotation`. |
 | `RestTemplate` | `RestClient`. Boot's support for `RestTemplate` is deprecated from 4.2. |
 | Spring Retry as an extra library | `@Retryable` and `@ConcurrencyLimit` are in Spring Framework 7; turn them on with `@EnableResilientMethods` |
+| `spring-boot-starter-aop` | `spring-boot-starter-aspectj` |
+| `spring-boot-starter-batch` | Now keeps its records in memory. To keep them in the database: `spring-boot-starter-batch-jdbc`. |
+| `spring-boot-starter-amqp` for RabbitMQ | From 4.2 that name is AMQP 1.0. RabbitMQ as before: `spring-boot-starter-rabbitmq`. |
+| Testcontainers 1: `org.testcontainers:postgresql` | Testcontainers 2: `org.testcontainers:testcontainers-postgresql`, class in `org.testcontainers.postgresql`; no JUnit 4 |
 | Undertow | Not supported. Tomcat or Jetty. |
 
 If the imports of a test annotation do not resolve, the package has moved. Look for the class in the test starter of that technology instead of guessing.
+
+**Settings that were renamed are ignored without an error,** for example `spring.data.mongodb.uri` (now `spring.mongodb.uri`) and `spring.session.redis.*` (now `spring.session.data.redis.*`). During the upgrade add `spring-boot-properties-migrator` at runtime scope: it lists them at the start. Take it out again afterwards.
+
+Behind a proxy that sends `X-Forwarded-Prefix`: from 4.2 the header is ignored until you set `server.request.header.forwarded.use-prefix=true`. Check a redirect.
 
 An own `ObjectMapper` bean from Boot 3 no longer shapes the web layer's JSON. Compare a real response before and after the upgrade, with dates and null fields in it.
 

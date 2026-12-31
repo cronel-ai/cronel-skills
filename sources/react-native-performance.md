@@ -25,3 +25,4 @@
 | Expo Atlas commands | https://docs.expo.dev/guides/analyzing-bundles/ | SDK 58 | 2026-12-31 |
 | R8 on by default in the Expo template | https://expo.dev/changelog/sdk-58 | SDK 58 | 2026-12-31 |
 | `enableProguardInReleaseBuilds = false` in the community template | https://github.com/react-native-community/template/blob/0.89-stable/template/android/app/build.gradle | 0.89 | 2026-12-31 |
+| Reading a shared value on the JavaScript thread blocks it until the UI thread answers | https://docs.swmansion.com/react-native-reanimated/docs/guides/performance/ and https://docs.swmansion.com/react-native-reanimated/docs/core/useSharedValue/ | 4.9 | 2026-12-31 |

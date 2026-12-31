@@ -3,7 +3,7 @@ name: caching
 description: Decides whether a cache is worth it, then sets keys, lifetime and invalidation so that nobody sees old prices or another person's page. Use it when something slow is repeated often, when you set Cache-Control or a CDN rule, or when people see old or wrong data.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Caching
@@ -21,7 +21,7 @@ A cache is a second copy of the truth. It makes a fast thing out of a slow one, 
 4. **Invalidate after the commit, by deleting.** Before the commit, another request fills the cache with the old value again. Deleting is safer than writing the new value, because two writers can finish in the wrong order. A slow reader can still store an old value, so every entry also gets a lifetime.
 5. **Protect the source when a popular entry ends.** Let one caller compute and the others wait (`singleflight` in Go, a short lock elsewhere), or serve the old value while one refreshes. Add some random time to lifetimes that start together.
 6. **Think of the odd values.** Keep "not found" for a short time. Never store an error or half a result as a good answer. When the cache is down the feature must still work, and the database must stand the load.
-7. **Give it a size and a rule for what to drop.** Redis refuses new writes when it is full unless you choose an eviction policy.
+7. **Give it a size and a rule for what to drop.** Redis refuses new writes when it is full unless you choose an eviction policy; the `volatile-*` ones refuse too when no key has a lifetime. A plain `SET` also removes the lifetime the key had: pass it again, or use `KEEPTTL`.
 8. For browsers and CDNs read `references/http-caching.md` before you set a header.
 
 Test with two accounts: A, then B, then signed out, on the same address. Change the data and look again. Sign out and press Back. Switch the cache off.

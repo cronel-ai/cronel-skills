@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Our Eloquent query for the orders page got slow, it seems to load the customer again for every row.",
+    "The queued job says the model was not found, but the row is there when I look.",
+    "Add a form request and a policy so that customers can only edit their own addresses, then run php artisan test.",
+    "After the last composer update the tests with ->change() in the migrations fail."
+  ],
+  "stays_closed": [
+    "This plain PHP script gives a deprecation warning since the server was updated.",
+    "The shop plugin on our WordPress site needs a new settings page."
+  ]
+}

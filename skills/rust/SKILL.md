@@ -3,7 +3,7 @@ name: rust
 description: Writes and reviews Rust that borrows instead of cloning, returns errors a caller can match, and does not block or deadlock in async code. Use it when you write, fix or review a Rust crate, or when the compiler pushes you towards a clone, an unwrap or an unsafe block.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Rust
@@ -16,11 +16,12 @@ The compiler checks memory. It does not check needless copies, panics, blocked t
    - take `&str`, `&[T]` or `&Path` as the parameter; take the owned value when you store it;
    - move a value out of a field with `std::mem::take`.
 
-   Clippy will not catch a needless clone for you: `redundant_clone` is off by default. Read each `.clone()` you added and say why it is there.
-3. **Library errors are an enum; program errors carry context.** A caller of a library must be able to match on the case. Mark the enum `#[non_exhaustive]` and keep the cause in `source()`. Do not put a dependency's error type in your public API unless you accept its major versions as yours.
-4. **No panic on input.** In library code, indexing, slicing a `str` at a byte offset, `unwrap`, integer division and `as` casts that cut a number are all places where input can end the program or change a value. Use `get`, `try_from` and `checked_*`. Where a panic is right, use `expect` with the reason it cannot happen.
+   Clippy will not catch a needless clone for you: `redundant_clone` is off by default.
+3. **Library errors are an enum; program errors carry context.** A caller of a library must be able to match on the case. Mark the enum `#[non_exhaustive]` and keep the cause in `source()`. Keep error types of dependencies out of your public API.
+4. **No panic on input.** In library code, indexing, slicing a `str` at a byte offset, `unwrap`, integer division and `as` casts that cut a number are all places where input can end the program or change a value. `a + b` that is too large panics in a debug build and wraps silently in a release build, so tests do not show it. Use `get`, `try_from` and `checked_*`. Where a panic is right, use `expect` with the reason.
 5. **In async code, ask of every call: can this block?** File access through `std`, heavy computing and a blocking client stop other tasks on that thread. A lock held across `.await` can deadlock. See `references/async.md`.
-6. **Each `unsafe` block gets a `// SAFETY:` comment** that names the rule and why it holds here. Keep the fields it relies on private, since safe code in the same module can break them. Run its tests under Miri if the project has it. If you cannot write the reason, do not write the block.
+6. **Flush what you buffer.** Dropping a `BufWriter` throws away the error of the last write: call `flush()?` first.
+7. **Each `unsafe` block gets a `// SAFETY:` comment** that names the rule and why it holds here. Keep the fields it relies on private. Run its tests under Miri if the project has it.
 
 Then run what the project's CI runs. Without one:
 

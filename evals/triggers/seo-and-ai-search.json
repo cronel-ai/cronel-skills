@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Our blog posts don't show up on Google, can you find out why?",
+    "We're moving the docs from /help to docs.example.com. What do we need to do so we don't lose visitors?",
+    "I want ChatGPT to be able to quote our site but not train on it.",
+    "Get the new marketing site ready for launch: titles, sitemap, robots.txt and so on."
+  ],
+  "stays_closed": [
+    "Lighthouse says our largest contentful paint is 6 seconds.",
+    "The search box in our app does not find names with accents."
+  ]
+}

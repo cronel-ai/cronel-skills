@@ -11,5 +11,7 @@
 | stdio rules | https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio | 2026-07-28 | 2026-12-31 |
 | Authorization: metadata, 401 answer, audience, no token passed on, small scopes | https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization | 2026-07-28 | 2026-12-31 |
 | SDKs adopt versions at their own pace | https://modelcontextprotocol.io/docs/2026-07-28/sdk | current | 2026-12-31 |
+| TypeScript: new packages, how long 1.x gets fixes | https://github.com/modelcontextprotocol/typescript-sdk | 2.6.0 | 2026-12-31 |
+| Python: `MCPServer`, the old import fails | https://github.com/modelcontextprotocol/python-sdk/blob/main/docs/migration.md | 2.4.1 | 2026-12-31 |
 | Inspector with a command line mode | https://modelcontextprotocol.io/docs/tools/inspector | current | 2026-12-31 |
 | Models choose worse from long tool lists; size of definitions | https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool, https://developers.openai.com/api/docs/guides/function-calling | current | 2026-12-31 |

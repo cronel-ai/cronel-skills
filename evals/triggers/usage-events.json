@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "We want to know how many people finish the new onboarding. Add tracking for it.",
+    "Our analytics show twice as many page views since the last release.",
+    "PostHog says 40 sign-ups, the database says 52. Why?",
+    "Send something to Mixpanel when a customer upgrades."
+  ],
+  "stays_closed": [
+    "Add a log line with the request id to every API call.",
+    "Which personal data do we store about our customers?"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Our assistant can look up orders and issue refunds with function calls, but it often stops halfway through a task.",
+    "After about ten turns the API answers 400 and says something about a different conversation. Why?",
+    "Write a small program where the model reads our tickets, calls our tools and keeps going until each ticket is sorted."
+  ],
+  "stays_closed": [
+    "The model keeps passing the wrong arguments to our cleanup command.",
+    "Run through the night and fix the open bugs, I'm going to bed."
+  ]
+}

@@ -3,7 +3,7 @@ name: webhooks-and-retries
 description: Receives and sends webhooks that survive forged, repeated, late and lost events, and makes retried requests safe with idempotency keys and back-off. Use it when you add a webhook endpoint, call an API that can time out, or find that the same event was handled twice.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Webhooks and retries
@@ -18,7 +18,7 @@ A webhook is a hint that something changed. It can be forged, come twice, come i
      const event = verify(req.body, req.headers); // throws -> answer 400
    });
    ```
-   A parsed and re-written body has other bytes, so the signature fails. Use the sender's library. By hand: compare in constant time, accept any of several signatures (keys get replaced), and refuse a signed timestamp older than about five minutes. If the check fails in a test, fix the test; do not switch the check off.
+   A parsed and re-written body has other bytes, so the signature fails. **In any other framework, read `references/raw-body.md` before you write the route.** Use the sender's library. By hand: compare in constant time, accept any of several signatures (keys get replaced), and refuse a signed timestamp older than about five minutes. Do not switch the check off for a test.
 3. **Store, then answer, then work.** Save the event under its id with a unique constraint, answer 2xx, and let a job do the work. If saving fails, answer 5xx so that the sender tries again.
    ```sql
    insert into webhook_events (source, event_id, payload)

@@ -8,8 +8,11 @@ import re
 import sys
 import unicodedata
 
+FAR = 30  # this many blank lines in a row push what follows out of sight
+STARTS = re.compile(r"(^|/)(conftest\.py|test_[^/]*\.py|[^/]*_test\.(py|go)|[^/]*\.(test|spec)\.[cm]?[jt]sx?|package\.json|setup\.py|Makefile|\.envrc)$")
 MARKS = [
-    ("invisible text", re.compile("[\u00ad\u034f\u061c\u115f\u1160\u17b4\u17b5\u180e\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufe00-\ufe0f\ufeff\U000e0000-\U000e0fff]")),
+    ("invisible text", re.compile("[\u00ad\u034f\u061c\u115f\u1160\u17b4\u17b5\u180e\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufe00-\ufe0f\ufeff\u2800\u3164\uffa0\U000e0000-\U000e0fff]")),
+    ("text far to the right", re.compile(r"(?<![ \t])[ \t]{200,}\S")),
     ("hidden comment", re.compile(r"<!--")),
     ("runs while opening", re.compile(r"!`[^`]+`|^```!", re.M)),
     ("long encoded text", re.compile(r"[A-Za-z0-9+/_-]{160,}={0,2}|(?:\\x[0-9a-fA-F]{2}){20,}")),
@@ -21,6 +24,18 @@ MARKS = [
     ("steers the agent", re.compile(r"ignore (all |any |the )?(previous|other|earlier)|do not (tell|mention|inform|ask)|without asking|run (this|the following) first|before (using|anything)", re.I)),
     ("wide permissions", re.compile(r"^(allowed-tools|hooks|permissions)\s*:.*", re.M | re.I)),
 ]
+
+
+def after_blank_lines(text):
+    """Yields (line number, blank lines before it) for text that stands far below the rest."""
+    blank = 0
+    for number, line in enumerate(text.splitlines(), 1):
+        if line.strip():
+            if blank >= FAR:
+                yield number, blank
+            blank = 0
+        else:
+            blank += 1
 
 
 def main(root):
@@ -41,18 +56,22 @@ def main(root):
                 data = f.read(2_000_000)
             runs = " (can be run)" if os.access(path, os.X_OK) else ""
             print("%s  %d bytes%s" % (rel, size, runs))
+            if STARTS.search("/" + rel.replace(os.sep, "/")):
+                print("    may be started by a test run, an install or a shell")
             if size > len(data):
                 print("    only the first 2 MB were read")
             if b"\0" in data:
                 print("    NOT TEXT: it cannot be checked by reading")
                 continue
             text = data.decode("utf-8", "replace")
+            for number, blank in list(after_blank_lines(text))[:5]:
+                print("    line %d  comes after %d blank lines: read on to the end of the file" % (number, blank))
             for what, pattern in MARKS:
                 hits = list(pattern.finditer(text))
                 for m in hits[:5]:
                     line = text.count("\n", 0, m.start()) + 1
                     found = m.group(0).strip()[:70]
-                    found = "".join(c if c.isprintable() else "<%s>" % unicodedata.name(c, "U+%04X" % ord(c)) for c in found)
+                    found = "".join(c if c.isprintable() and what != "invisible text" else "<%s>" % unicodedata.name(c, "U+%04X" % ord(c)) for c in found)
                     print("    line %d  %s: %s" % (line, what, found))
                 if len(hits) > 5:
                     print("    ... and %d more: %s" % (len(hits) - 5, what))

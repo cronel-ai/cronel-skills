@@ -1,14 +1,14 @@
 ---
 name: docker-image
-description: Writes a Dockerfile whose image is small, builds from cache, runs without root, stops cleanly and holds no secret. Use it when you write or repair a Dockerfile, when a build is slow or an image is large, or when a container is killed on every stop.
+description: Writes a Dockerfile whose image is small, builds from cache, runs without root, stops cleanly and holds no secret, and Compose files that keep their data. Use it when you write or repair a Dockerfile or a Compose file, when a build is slow or an image is large, or when a container is killed on every stop.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Docker image
 
-1. **Ask where it runs:** Compose, Kubernetes or a hosting platform, and on which processor. Built on an ARM laptop, an image starts on an AMD64 server only if you build it with `--platform linux/amd64`.
+1. **Ask where it runs:** Compose, Kubernetes or a hosting platform, and on which processor. Built on an ARM laptop, an image starts on an AMD64 server only if you build it with `--platform linux/amd64`. Before you write or change a Compose file, read `references/compose.md`.
 2. **Write `.dockerignore` first:** `.git`, `.env*`, `node_modules`, build output, local databases. Without it, `COPY . .` puts them into a layer and breaks the cache on every commit.
 3. **Build in one stage, run in another.** An example for Node.js; keep the shape, use the project's tools and versions:
    ```dockerfile

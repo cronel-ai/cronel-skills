@@ -44,9 +44,20 @@ Check the installed version before you use or repair one of these.
 |---|---|
 | 1.57 | `page.accessibility` is gone |
 | 1.58 | The `_react` and `_vue` selectors are gone |
+| 1.62 | Component tests with stories and a built-in `mount`, in place of the `experimental-ct` packages |
 | 1.63 | Named test locks; the old component-testing packages get no more updates |
-| 1.64 | `--shuffle` runs tests in random order; `locator.within()` |
-| 1.65 | Actions wait until an element is no longer `inert`; Node.js 20 is no longer tested |
+| 1.64 | `--shuffle` runs tests in random order; `locator.within()`. A device from `devices` also sets the size of the `screen`. What is inside a hidden iframe counts as hidden |
+| 1.65 | Actions wait until an element is no longer `inert`; Node.js 20 is no longer tested. Class fields follow the tsconfig, see below |
 | 1.66 | `locateOnlyVisible` option; ARIA snapshots now show `[required]`; the default path of cookies added by `url` changed |
+
+From 1.65 this page object fails with "Cannot read properties of undefined" when the tsconfig has a `target` of ES2022 or later, or none. The field is filled before `page` is:
+
+```ts
+readonly save = this.page.getByRole('button', { name: 'Save' });   // wrong
+constructor(private readonly page: Page) {}
+
+readonly save: Locator;                                            // right
+constructor(page: Page) { this.save = page.getByRole('button', { name: 'Save' }); }
+```
 
 After an upgrade, read the breaking changes of every version in between, not only the newest.

@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Going from one product to the next in our shop made with runes and +page files still shows the old price until I reload.",
+    "Add an account area under src/routes, with a load function in +page.server.ts, that only signed-in customers can open.",
+    "After updating kit to 3 the build says it cannot find $lib.",
+    "My $effect does not run again when the filter changes."
+  ],
+  "stays_closed": [
+    "This React component renders again on every key press.",
+    "The first page takes five seconds to show its big picture on a phone."
+  ]
+}

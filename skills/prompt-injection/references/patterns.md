@@ -40,7 +40,7 @@ Once a session has read outside text, take away the tools that reach private dat
 - **Document search.** Filter by the person's rights in the search query, before text reaches the model. Asking the model to leave out what the person may not see does not work. Anyone who can add a document can add instructions.
 - **Memory.** A note saved while reading a hostile page works again next week. Save facts in a fixed form, with where they came from, and let the person see and delete them.
 - **Third-party tool servers.** Their tool names, descriptions and results are outside text too. Pin the version, and look again when the description changes.
-- **Agents in CI.** Anyone can write an issue, a branch name or a pull request title. A job that reads them must not hold a write token or a deploy secret.
+- **Agents in CI.** Anyone can write an issue, a branch name or a pull request title. A job that reads them must not hold a write token or a deploy secret. Handing the text over in `env:` protects the shell, not the model that reads it. Some agents also load hooks and tool servers from the branch that was checked out, without asking; see the `untrusted-repo` skill.
 - **Several agents.** What one agent hands to the next is still outside text if any part of it came from outside.
 - **Titles and logs.** A model that names a chat or sums up logs reads hostile text as well.
 

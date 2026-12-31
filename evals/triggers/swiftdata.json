@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Rename this field in our @Model class. The app has been in the App Store since spring.",
+    "The import runs in a background actor, but after a restart the new entries are gone.",
+    "Some users say the app closes right after yesterday's update. New installs are fine, and we changed the Trip model.",
+    "People want to see their entries on the iPad too. Sync the models over iCloud."
+  ],
+  "stays_closed": [
+    "Add a column to the orders table in Postgres without locking it.",
+    "The toolbar in our SwiftUI app looks wrong on the new foldable iPhone."
+  ]
+}

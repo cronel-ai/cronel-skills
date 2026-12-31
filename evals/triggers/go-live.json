@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "The app runs on my laptop. How do we get it onto the internet for our first customers?",
+    "I bought a domain, now it should point to our site, and we want to send mail from it.",
+    "I'm scared of waking up to a huge cloud bill. What can we do before we launch?",
+    "Our sign-up emails land in the spam folder."
+  ],
+  "stays_closed": [
+    "Bring today's fix out to production, step by step.",
+    "Submit the new build to the App Store."
+  ]
+}

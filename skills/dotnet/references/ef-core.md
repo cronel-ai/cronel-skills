@@ -7,7 +7,7 @@ Checked on 2026-12-31 with EF Core 11 and 10. Look up the project's version in i
 `query.ToQueryString()` shows it, or set the log category `Microsoft.EntityFrameworkCore.Database.Command` to `Information`. Look for:
 
 - **One query per row.** With lazy-loading proxies, a loop over a navigation property does this quietly. Use a projection with `Select`, or `Include`.
-- **Rows multiplied.** Two sibling collections in `Include` give every combination of both. Use `AsSplitQuery()`. It sends several queries, so data can change in between. With `Skip` and `Take`, sort by something unique; before EF Core 10 a sort that was not unique could give wrong rows.
+- **Rows multiplied.** Two sibling collections in `Include` give every combination of both. Use `AsSplitQuery()`. It sends several queries, so data can change in between. EF Core 11 then throws `DbQueryConcurrencyException`, where older versions quietly left children out: try again, or read inside a snapshot transaction. With `Skip` and `Take`, sort by something unique; before EF Core 10 a sort that was not unique could give wrong rows.
 - **Filtering in memory.** `AsEnumerable()` or `ToList()` before `Where` loads the table.
 - **A list in `Contains`.** From EF Core 10 each value becomes its own parameter. A query that was tuned for the older form may get another plan.
 

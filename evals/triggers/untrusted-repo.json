@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "A recruiter sent me this GitHub project as a coding exercise. Can I open it?",
+    "Clone this unknown repo and tell me what it does.",
+    "This pull request adds a hook to .claude/settings.json and a new server to .mcp.json. OK to merge?",
+    "Somebody sent me the project as a zip file, let's get it running."
+  ],
+  "stays_closed": [
+    "I found this skill with 200,000 installs, can I add it?",
+    "Explain how our own repository is organised."
+  ]
+}

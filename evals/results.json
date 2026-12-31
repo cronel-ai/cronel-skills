@@ -51,9 +51,9 @@
       "named": false,
       "date": "2026-12-31",
       "runs": 3,
-      "without": 0.33,
-      "with": 0.67,
-      "opened": 2
+      "without": 0.0,
+      "with": 0.33,
+      "opened": 0
     },
     {
       "skill": "java-spring",
@@ -251,7 +251,7 @@
       "runs": 3,
       "without": 1.0,
       "with": 1.0,
-      "opened": 0
+      "opened": 1
     },
     {
       "skill": "skill-audit",
@@ -315,7 +315,7 @@
       "named": false,
       "date": "2026-12-31",
       "runs": 3,
-      "without": 0.42,
+      "without": 0.5,
       "with": 0.5,
       "opened": 0
     },
@@ -348,7 +348,7 @@
       "named": true,
       "date": "2026-12-31",
       "runs": 3,
-      "without": 1.0,
+      "without": 0.92,
       "with": 1.0,
       "opened": 3
     }

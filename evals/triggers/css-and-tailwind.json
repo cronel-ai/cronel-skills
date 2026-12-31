@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "The badge colour works on my machine but is grey after the production build.",
+    "My sticky header does not stick any more. Why?",
+    "We are on Tailwind 3. Move us to 4.",
+    "The dropdown is hidden behind the card next to it, even with z-index 9999."
+  ],
+  "stays_closed": [
+    "Check whether people can use our sign-up page with the keyboard only.",
+    "Our landing page takes six seconds until the picture shows."
+  ]
+}

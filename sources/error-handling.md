@@ -17,3 +17,11 @@ Where the emphasis comes from: our own reviews of work done by coding agents. A 
 | `runCatching` catches every `Throwable` | https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/run-catching.html | current | 2026-12-31 |
 | A dropped `BufWriter` ignores errors | https://doc.rust-lang.org/std/io/struct.BufWriter.html | current | 2026-12-31 |
 | After an error, `commit` rolls the transaction back | https://www.postgresql.org/docs/current/tutorial-transactions.html | 18 | 2026-12-31 |
+| `Throwable` covers `Error` and `Exception` | https://www.php.net/manual/en/class.throwable.php | 8.6 | 2026-12-31 |
+| `json_decode` gives `null` for broken text; `JSON_THROW_ON_ERROR` | https://www.php.net/manual/en/function.json-decode.php | 8.6 | 2026-12-31 |
+| `return` in `finally` is deprecated in PHP | https://www.php.net/manual/en/migration86.deprecated.php and the `UPGRADING` file of 8.6 | 8.6 | 2026-12-31 |
+| Laravel's client does not throw on 4xx and 5xx | https://laravel.com/docs/13.x/http-client | 13 | 2026-12-31 |
+| A bare `rescue` takes `StandardError` | https://docs.ruby-lang.org/en/4.0/syntax/exceptions_rdoc.html | 4.0 | 2026-12-31 |
+| `return` in `ensure` drops the exception; `rescue` lets `Interrupt` through | run on Ruby | 2.6.10 | 2026-12-31 |
+| `save` gives `false`, `save!` raises | https://guides.rubyonrails.org/active_record_validations.html | 8.1 | 2026-12-31 |
+| `Repo.transact` rolls back on `{:error, _}`; `Repo.transaction` is deprecated | https://hexdocs.pm/ecto/Ecto.Repo.html | 3.15 | 2026-12-31 |

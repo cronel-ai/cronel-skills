@@ -3,14 +3,14 @@ name: mcp-server
 description: Builds or reviews an MCP server with few clear tools, checked input, errors a model can act on and safe access. Use it when you connect a product, a database or an API to agents over the Model Context Protocol, or when agents call the wrong tool or drown in long results.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # MCP server
 
-The reader of your interface is a model. It sees names, descriptions and error texts, and nothing else. The protocol itself changed a lot in 2026, so code from memory is probably old.
+The reader of your interface is a model. It sees names, descriptions and error texts only. The protocol itself changed a lot in 2026, so code from memory is probably old.
 
-1. **Settle the version first.** The current specification is 2026-07-28. It removed the `initialize` handshake and the session. Look up which versions the project's SDK and the clients support. Let the SDK handle the protocol. Read `references/protocol.md` before you write code.
+1. **Settle the version first.** The current specification is 2026-07-28. It removed the `initialize` handshake and the session, and the SDKs renamed packages and classes. Look up what the project's SDK and clients support. Read `references/protocol.md` before you write code or install a package.
 2. **Start from what people want done, not from your API.** One `create_invoice` that looks up the customer beats three tools that mirror endpoints. Leave out what nobody asked for: a model picks worse from a long list.
 3. **Write each tool for someone who cannot ask back:** what it does, when *not* to use it, what comes back, and the limits. Give parameters clear names (`customer_id`, not `id`), enums, formats and one example. Do not ask for what the server already knows, such as the signed-in user.
 4. **Check every input on the server.** The schema is a hint to the model, not a guard. Check rights for the signed-in user on every call and for each object, not only when the list of tools is made.

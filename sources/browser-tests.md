@@ -14,3 +14,5 @@ Playwright 1.66.1 was the current release on 2026-12-31.
 | Service workers hide requests from `page.route`; `serviceWorkers: 'block'` | https://playwright.dev/docs/network#missing-network-events-and-service-workers | 1.66 | 2026-12-31 |
 | `setFixedTime` keeps timers running; `install` has to come first | https://playwright.dev/docs/clock | 1.66 | 2026-12-31 |
 | Changes per version in the table | https://playwright.dev/docs/release-notes | 1.57 to 1.66 | 2026-12-31 |
+| Class fields follow `useDefineForClassFields`; a page object that reads `this.page` in a field fails | https://playwright.dev/docs/release-notes#version-165 | 1.65 | 2026-12-31 |
+| Component tests with stories; the experimental packages are no longer updated | https://playwright.dev/docs/test-components | 1.62, 1.63 | 2026-12-31 |

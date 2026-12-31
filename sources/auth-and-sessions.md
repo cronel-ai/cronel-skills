@@ -10,4 +10,7 @@
 | Verify the algorithm, issuer and audience of a JWT | https://www.rfc-editor.org/rfc/rfc8725 | RFC 8725 | 2026-12-31 |
 | `kid`, `jku`, `x5u` are possible attacker input | https://datatracker.ietf.org/doc/draft-ietf-oauth-rfc8725bis/ | draft 10, in the RFC Editor queue | 2026-12-31 |
 | Checks in the routing layer should not be the only ones | https://nextjs.org/docs/app/guides/authentication | current | 2026-12-31 |
-| Object-level access checks (background reading, no text taken) | https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/ | 2023 | 2026-12-31 |
+| Object-level access checks (background; the rules are in `access-control`) | https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/ | 2023 | 2026-12-31 |
+| A session cached in a cookie can go on working after it was revoked, until the cache expires (one library's own warning) | https://better-auth.com/docs/concepts/session-management | current | 2026-12-31 |
+| Sign-out must end every further use; self-contained tokens need an extra measure | https://github.com/OWASP/ASVS/blob/master/5.0/en/0x16-V7-Session-Management.md | ASVS 5.0, 7.4.1 | 2026-12-31 |
+| Which part of `X-Forwarded-For` can be believed | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Forwarded-For | current | 2026-12-31 |

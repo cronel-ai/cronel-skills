@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "There is a wrangler.jsonc in this repo. Add an endpoint that stores the uploaded picture in R2.",
+    "One visitor suddenly saw another visitor's name on our edge function at Cloudflare.",
+    "Should our like counter live in KV or in a Durable Object?",
+    "Do we have to move from wrangler to the new cf command?"
+  ],
+  "stays_closed": [
+    "Set the right Cache-Control headers for our images.",
+    "We launch next week for the first time. What is still missing?"
+  ]
+}

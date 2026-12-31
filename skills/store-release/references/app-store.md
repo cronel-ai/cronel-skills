@@ -10,7 +10,10 @@ Checked on 31 December 2026. Look at Apple's page of upcoming requirements befor
 | 9 September 2026 | Minimum iOS version of the app is 13 or higher |
 | April 2027 | iOS 27 SDK, minimum iOS version 15; screenshots for iPhone Duo when the app uses the iOS 27.1 SDK |
 
-Built with Xcode 27, a UIKit app without the scene life cycle does not start. Install the build and open it before you upload it.
+Built with Xcode 27 and the iOS 27 SDK:
+
+- A UIKit app without the scene life cycle does not start. Open the installed build before you upload it.
+- An app without a launch screen is refused. The `Info.plist` of the finished build needs `UILaunchScreen`, `UILaunchStoryboardName`, `UILaunchScreens` or `UILaunchStoryboards`.
 
 ## Why versions are refused
 
@@ -37,6 +40,17 @@ An upload that passed the tool can still be refused a few minutes later by email
 
 The privacy manifest gives a reason for certain system functions, also for those that SDKs call. The privacy answers in App Store Connect are a separate form. For the EU, the account needs its trader status.
 
+An app that asks for tracking needs the expanded prompt in France, Germany, Italy, Poland and Romania (App Tracking Transparency, iOS 27.2).
+
+## Texts
+
+| Field | Limit |
+|---|---|
+| Name, subtitle | 30 characters each |
+| Keywords | 100 **bytes**: é or ş counts twice. No name of another app or company |
+| Promotional text | 170; can change without a new version |
+| Description, what is new | 4,000 each, no HTML |
+
 ## Release
 
 1. Choose "manual release" in the version. After approval it waits, and the person presses the button.
@@ -46,13 +60,13 @@ The privacy manifest gives a reason for certain system functions, also for those
    - There is no way back to the old version. A fix is a new build with a new review.
 3. A first version has no phased release. Use TestFlight to go slowly.
 
-Half of the submissions are looked at within 24 hours and 90 percent within 48. For a serious fault in a live version, the person can ask for a faster review. Do not plan with it.
+Half of the submissions are looked at within 24 hours and 90 percent within 48. For a serious fault in a live version, the person can ask for a faster review.
 
 ## After a refusal
 
 1. Read the full message and the pictures. Repeat what the reviewer did, on the same kind of device, with the build they had.
 2. If they misunderstood: answer in the message thread with steps or a short video. A new build is not needed.
 3. If they are right: fix it, look for the same thing in the rest of the app, submit again and say what changed.
-4. If the rule was applied wrongly, the person can appeal. Stay with facts.
+4. If the rule was applied wrongly, the person can appeal.
 
 Do not hide a feature from review and turn it on later. That can cost the account.

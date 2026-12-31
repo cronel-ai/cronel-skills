@@ -17,3 +17,6 @@ Current on 2026-12-31: `actions/checkout` 7.0.1, `actions/setup-node` 7.2.0, `ac
 | Automatic caching in setup-node, `package-manager-cache: false` | https://github.com/actions/setup-node/blob/main/README.md | 7.2.0 | 2026-12-31 |
 | Skipped workflow stays pending, skipped job counts as success, dependent jobs need `always()` | https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/collaborating-on-repositories-with-code-quality-features/troubleshooting-required-status-checks | | 2026-12-31 |
 | Late schedules, 60 days, default branch only, events made with `GITHUB_TOKEN` | https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows | | 2026-12-31 |
+| Subject with numbers for repositories created, renamed or transferred after 15 July 2026; not on Enterprise Server | https://docs.github.com/en/actions/reference/security/oidc |  | 2026-12-31 |
+| `uses: $/path`, runner 2.336.0 or later | https://github.blog/changelog/2026-07-30-reference-same-repository-actions-with-self-repository-syntax/ | 2.336.0 | 2026-12-31 |
+| Meaning of the `author_association` values | https://docs.github.com/en/graphql/reference/enums#commentauthorassociation |  | 2026-12-31 |

@@ -39,4 +39,5 @@ The asyncio policy functions (`set_event_loop_policy`) go away in 3.16. Pass `lo
   # dependencies = ["httpx"]
   # ///
   ```
+- **`httpx` and `httpx2` are two packages.** `httpx2` (Python 3.11 and later) goes on from `httpx` under another name and gets the more frequent updates. Its responses and exceptions are classes of its own: `except httpx.TimeoutException` does not catch an error from `httpx2`. Use the one the project has, and do not mix them in one call path. The test client of Starlette and FastAPI now wants `httpx2` and warns with the old one; that alone is no reason to change the program's own calls.
 - Do not name a file like a module you import: `email.py`, `types.py`, `queue.py`. It is found first.

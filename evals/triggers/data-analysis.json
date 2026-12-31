@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "How many customers bought something twice last month? The orders are in orders.csv.",
+    "Revenue in the dashboard and in the export differ by 8%. Which one is right?",
+    "Find out why fewer trial users became paying customers in October."
+  ],
+  "stays_closed": [
+    "The nightly import into the warehouse has to pick up late rows too.",
+    "This report query takes 40 seconds, make it faster."
+  ]
+}

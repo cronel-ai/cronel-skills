@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Make the side menu slide in and out nicely.",
+    "The dialog fades in, but it vanishes instantly when I close it.",
+    "When I click the accordion twice quickly it jumps around.",
+    "Our toasts feel sluggish, can you make them snappier?"
+  ],
+  "stays_closed": [
+    "The page jumps while the images load and our CLS is 0.3.",
+    "Add an empty state and a spinner to the orders list."
+  ]
+}

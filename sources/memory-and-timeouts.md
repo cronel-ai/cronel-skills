@@ -27,3 +27,5 @@ Where the emphasis comes from: our own reviews of work done by coding agents. A 
 | `-diff_base` | https://github.com/google/pprof/blob/main/doc/README.md | current | 2026-12-31 |
 | `GC.class_histogram`, `GC.heap_dump` | https://docs.oracle.com/en/java/javase/25/docs/specs/man/jcmd.html | 25 | 2026-12-31 |
 | A small slice keeps the whole array alive | https://go.dev/blog/slices-intro | current | 2026-12-31 |
+| `dotnet-gcdump` collects, reports and forces a full collection | https://learn.microsoft.com/dotnet/core/diagnostics/dotnet-gcdump | current | 2026-12-31 |
+| `dotnet-counters`, `dotnet-dump` and `gcroot` for a leak | https://learn.microsoft.com/dotnet/core/diagnostics/debug-memory-leak | current | 2026-12-31 |

@@ -20,6 +20,9 @@ A project on 8 or 9 gets no more security fixes. Say so once, and leave the upgr
 
 **From .NET 11**
 - A host whose `BackgroundService` fails now throws from `RunAsync`, so the process ends with an error code. Before, it stopped with code 0 and the restart rule of the platform might not act.
+- **Numbers can come out differently, without a warning.** `(decimal)1.23` gave 1.23 and now gives the exact value of the `double`, 1.22999…. `Math.Round(655.925, 2, MidpointRounding.AwayFromZero)` gave 655.93 and now gives 655.92. Before you upgrade code that handles money, search for casts from `double` to `decimal` and for `Math.Round` on a `double`, and write a test with real amounts.
+- Form posts from another origin are refused with 400 by default in an application built with `WebApplication.CreateBuilder`. If the caller is one of yours, allow its origin in the CORS policy; do not switch the check off. Endpoints that take JSON are not affected.
+- On x64 the processor has to support x86-64-v2, or the process does not start. Check old servers and emulated machines.
 - Validation can be asynchronous.
 - EF Core reports an error when you apply migrations and it finds none, often because the wrong assembly was set.
 - C# 15 brings union types and closed hierarchies. Use them only if the project's `LangVersion` allows it and the team's code already does.
@@ -44,6 +47,7 @@ Turn it on file by file with `#nullable enable`. With EF Core, turning it on mak
 ## Smaller traps
 
 - `HttpContext` must not be used after the request ends or from several threads. Copy the values you need first.
+- A typed client inside a singleton loses the renewal of connections.
 - Clients from `IHttpClientFactory` share cookies through the pooled handler. Turn cookies off, or manage your own client, when users must stay apart.
 - Await a `ValueTask` once. For anything else call `AsTask()`.
 - `ConfigureAwait(false)` belongs in general libraries. ASP.NET Core code does not need it.

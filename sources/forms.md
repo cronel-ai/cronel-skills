@@ -10,6 +10,7 @@
 | `badInput` | https://developer.mozilla.org/en-US/docs/Web/API/ValidityState/badInput | current | 2026-12-31 |
 | `autocomplete` values; `off` does not stop password managers | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/autocomplete | current | 2026-12-31 |
 | `username` for sign-in email, stable names and ids | https://web.dev/articles/sign-in-form-best-practices | current | 2026-12-31 |
+| `aria-invalid`, not on an empty required field before sending; hidden text that is referred to is still read | https://www.w3.org/TR/wai-aria-1.2/#aria-invalid , https://www.w3.org/TR/accname-1.2/ | 1.2 | 2026-12-31 |
 | Card and phone fields | https://web.dev/articles/payment-and-address-form-best-practices | current | 2026-12-31 |
 | `date` value is always `yyyy-mm-dd` | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/date , day before in New York tried in Node 25 | current | 2026-12-31 |
 | A button in a form submits by default | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/button | current | 2026-12-31 |

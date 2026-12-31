@@ -3,7 +3,7 @@ name: llm-cost
 description: Lowers what a language model feature costs by measuring where the tokens go, keeping the prompt cache working and choosing the model per step by test. Use it when an API bill grows, before you scale up a feature or an agent, or when you plan a large batch of model calls.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # LLM cost
@@ -18,7 +18,7 @@ The bill is calls × tokens × price, and nearly always one part leads. Find it 
    Breaks it:  "Today is 2026-12-31 14:03. You are ..." + tools + question
    Keeps it:   tools + instructions + documents + question with the date
    ```
-   Then look at the cached tokens in real traffic. Below a minimum length nothing is cached, and no error tells you. With some providers, writing to the cache costs more than plain input. Read `references/caching.md` first.
+   Then look at the cached tokens in real traffic. Below a minimum length nothing is cached, and no error tells you. In a conversation, only add to the end; some models refuse edits. See `references/caching.md`.
 5. **Choose the model per step, by test.** Run the same cases on a cheaper model and on a lower reasoning setting. Compare the cost per *solved* case, with retries. A cheap model that needs three tries is not cheap. See the `llm-evals` skill.
 6. **Send what can wait as a batch.** Several large providers take about half the price for answers within a day. Try one request live first. Match results by your own id, since the order can differ, and handle those that expired.
 7. **Set limits before you need them.** A maximum of steps and of money per task, a budget per customer, a spending limit at the provider, and an alarm on the daily sum. Retry only what can succeed, with growing pauses.

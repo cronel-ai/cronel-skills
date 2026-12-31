@@ -2,7 +2,8 @@
   "opens": [
     "On Android the form is empty again after I turn the phone.",
     "This LaunchedEffect keeps calling the old callback.",
-    "Our LazyColumn on the orders screen stutters on cheap phones."
+    "Our LazyColumn on the orders screen stutters on cheap phones.",
+    "Since we target Android 16 the last row of the list hides behind the navigation bar."
   ],
   "stays_closed": [
     "Write a Kotlin native module for our React Native app.",

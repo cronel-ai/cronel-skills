@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Two workers updating the stock table keep failing with error 1213. What do we do?",
+    "On our MariaDB shop the lookup by phone number got slow although there is an index on it.",
+    "Import these customers into the table on our InnoDB server and skip the ones that are already there."
+  ],
+  "stays_closed": [
+    "Postgres picks a sequential scan for the orders list.",
+    "Rename the status column on the live orders table without downtime."
+  ]
+}

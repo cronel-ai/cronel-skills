@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Write the YAML so our API runs in the cluster with two copies and scales up under load.",
+    "The node upgrade has been hanging for an hour because one pod will not leave.",
+    "We still use ingress-nginx. What do we have to do?",
+    "I added a network policy but every pod can still reach the database."
+  ],
+  "stays_closed": [
+    "Plan the release of version 5 so that nobody notices the switch.",
+    "Our container image is far too big, make it smaller."
+  ]
+}

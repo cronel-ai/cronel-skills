@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "manage.py makemigrations suddenly wants to change the id of every model after the update.",
+    "The Celery task says the order does not exist although the view has just saved it.",
+    "Add an endpoint with a ModelViewSet so customers can see their own invoices.",
+    "The admin list page got slow since we show the customer name, I count hundreds of queries."
+  ],
+  "stays_closed": [
+    "Our command line tool in Python needs a flag for a dry run.",
+    "The Postgres query for the monthly report takes nine seconds, here is the explain output."
+  ]
+}

@@ -26,3 +26,15 @@
 | Test slices, rollback with a real port, `@ComponentScan`, `@ServiceConnection` | https://docs.spring.io/spring-boot/reference/testing/spring-boot-applications.html | 4.2 | 2026-12-31 |
 | When the test database is replaced | https://docs.spring.io/spring-boot/api/java/org/springframework/boot/jdbc/test/autoconfigure/AutoConfigureTestDatabase.Replace.html | 4.2 | 2026-12-31 |
 | Liveness must not depend on other systems | https://docs.spring.io/spring-boot/reference/actuator/endpoints.html | 4.2 | 2026-12-31 |
+| Renamed settings and the migrator, batch, `aspectj` starter | https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide, https://docs.spring.io/spring-boot/appendix/application-properties/index.html | 4.0 | 2026-12-31 |
+| `spring-boot-starter-rabbitmq`, `X-Forwarded-Prefix` | https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes | 4.2 | 2026-12-31 |
+| Testcontainers 2: names, packages, JUnit 4 | https://github.com/testcontainers/testcontainers-java/releases/tag/2.0.0 | 2.0.0 | 2026-12-31 |
+| Kotlin: final classes, checked exceptions and `@Throws`, `\$` in `@Value`, constructor injection | https://docs.spring.io/spring-framework/reference/languages/kotlin/spring-projects-in.html | 7.0 | 2026-12-31 |
+| Kotlin: Spring plugin | https://kotlinlang.org/docs/all-open-plugin.html | 2.5 | 2026-12-31 |
+| Kotlin: the JPA plugin opens entities from 2.3.20, and what happens without it | https://kotlinlang.org/docs/whatsnew2320.html | 2.3.20 | 2026-12-31 |
+| Kotlin: a data class builds `equals`, `hashCode` and `toString` from the constructor (that this suits entities badly is our conclusion) | https://kotlinlang.org/docs/data-classes.html | 2.5 | 2026-12-31 |
+| Kotlin: where an annotation lands, and the flag for the old rule | https://kotlinlang.org/docs/annotations.html, https://kotlinlang.org/docs/compatibility-guide-24.html | 2.4 | 2026-12-31 |
+| Kotlin: Jackson module registered by Boot, MockK recommended | https://docs.spring.io/spring-boot/reference/features/kotlin.html | 4.2 | 2026-12-31 |
+| Kotlin: transactions in coroutines through `TransactionalOperator` | https://docs.spring.io/spring-framework/reference/languages/kotlin/coroutines.html | 7.0 | 2026-12-31 |
+| Kotlin: imperative transactions need the same thread; no coroutine support for JPA (a maintainer's answer) | https://github.com/spring-projects/spring-data-jpa/issues/3598 | current | 2026-12-31 |
+| Kotlin: `runCatching` catches the cancellation too | https://github.com/Kotlin/kotlinx.coroutines/issues/1814 | open | 2026-12-31 |

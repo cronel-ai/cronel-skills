@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "GET /api/orders/:id returns the order, can you make sure customers only see their own?",
+    "A customer called: the export had someone else's invoices in it.",
+    "Add roles: owners can invite people, members can only read.",
+    "We are signing a second company. Until now everything in the database belonged to one."
+  ],
+  "stays_closed": [
+    "After I log out, the old token still works in Postman.",
+    "Speed up the query that lists all orders of a customer."
+  ]
+}

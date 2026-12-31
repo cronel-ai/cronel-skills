@@ -28,3 +28,8 @@
 | The in-memory provider is discouraged for tests | https://learn.microsoft.com/ef/core/testing/choosing-a-testing-strategy | current | 2026-12-31 |
 | Migration lock, scripts and bundles | https://learn.microsoft.com/ef/core/managing-schemas/migrations/applying | 9+ | 2026-12-31 |
 | `UseDefaultServiceProvider` with scope validation | https://learn.microsoft.com/dotnet/api/microsoft.extensions.hosting.hostinghostbuilderextensions.usedefaultserviceprovider | 10 | 2026-12-31 |
+| Casts between `double` and `decimal` keep the exact value | https://learn.microsoft.com/dotnet/core/compatibility/core-libraries/11/decimal-biginteger-floating-point-conversions | 11 | 2026-12-31 |
+| `Math.Round` rounds the exact value | https://learn.microsoft.com/dotnet/core/compatibility/core-libraries/11/math-round-digits | 11 | 2026-12-31 |
+| x86-64-v2 is needed | https://learn.microsoft.com/dotnet/core/compatibility/jit/11/minimum-hardware-requirements | 11 | 2026-12-31 |
+| Form posts from another origin are refused by default; JSON endpoints are not affected | https://learn.microsoft.com/aspnet/core/migration/100-to-110 | 11 | 2026-12-31 |
+| `DbQueryConcurrencyException` with split queries | https://learn.microsoft.com/ef/core/what-is-new/ef-core-11.0/breaking-changes | 11 | 2026-12-31 |

@@ -13,6 +13,7 @@
 | iOS | `Assets.xcassets`, extensions of `Color` and `Font` |
 | Android | `ui/theme/` with `Color.kt`, `Type.kt`, `Theme.kt` |
 | Design tokens | `*.tokens.json`, with values under `$value` |
+| Written for agents | `DESIGN.md`: values in YAML, reasons in the text. If the two disagree, the values count. If it disagrees with the running product, say so instead of mixing the two |
 
 Look for a Storybook as well (`*.stories.*`), and for a brand or style guide in the documents.
 

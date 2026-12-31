@@ -3,7 +3,7 @@ name: resume-work
 description: Takes over work that was left unfinished, by finding out what is really there before continuing. Use it when you continue after a break, a crash or a shortened conversation, or take over a branch from another person or agent.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Resume work
@@ -21,7 +21,7 @@ The notes say what somebody believed. The files say what is true. Read both, and
    - *done:* you checked it yourself;
    - *begun:* what is missing;
    - *not begun.*
-   A ticked box or a note that says "done" counts as begun until you have seen it work.
+   A ticked box or a note that says "done" counts as begun until you have seen it work. An explanation in the notes ("it is the cache") is a claim as well: test it before you build on it. After a shortened conversation, look for a task in `git log` before you do it again.
 6. **Find out why it stopped.** Tired, interrupted, or stuck? If it was stuck, the notes or the last commits show on what. Do not walk into the same wall.
 7. **Decide whether to continue or start again.** If you cannot explain the half-finished code after a fair look, a fresh start with what it taught you is often shorter. Say so before you throw work away that is not yours.
 8. **Continue with the smallest step** that leaves everything working, and write down where you are.

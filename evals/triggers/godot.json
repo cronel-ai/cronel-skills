@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "My enemy scene has 250 health in the inspector but in the game it starts with 100. Here is the .gd script.",
+    "body_entered never fires on my RigidBody2D bullet, even though it clearly hits the wall.",
+    "Add a dash to the player in this GDScript project and check that it works.",
+    "The exported build doesn't find levels.json, but it runs fine from the editor."
+  ],
+  "stays_closed": [
+    "The list in our React app flickers when I scroll. Fix it.",
+    "Our C# API slows down when many players log in at once."
+  ]
+}

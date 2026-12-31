@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Our support bot keeps promising delivery dates although the instructions forbid it. Fix the instructions.",
+    "Write the system message for a feature that turns meeting notes into tasks.",
+    "We're switching the summary feature to a newer model. What has to change in our instructions?"
+  ],
+  "stays_closed": [
+    "Is the new wording really better than the old one? Measure it.",
+    "Write the rules file for the coding agents in this repository."
+  ]
+}

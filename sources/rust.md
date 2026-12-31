@@ -16,3 +16,5 @@
 | `async_fn_in_trait` warning | https://doc.rust-lang.org/rustc/lints/listing/warn-by-default.html | 1.101 | 2026-12-31 |
 | Unsafe code relies on the privacy of its module | https://doc.rust-lang.org/nomicon/working-with-unsafe.html | current | 2026-12-31 |
 | What Miri finds | https://github.com/rust-lang/miri | current | 2026-12-31 |
+| Overflow panics in debug builds and wraps in release builds by default (`overflow-checks`) | https://doc.rust-lang.org/reference/expressions/operator-expr.html#overflow, https://doc.rust-lang.org/cargo/reference/profiles.html | 1.101 | 2026-12-31 |
+| Dropping a `BufWriter` ignores write errors | https://doc.rust-lang.org/std/io/struct.BufWriter.html | 1.101 | 2026-12-31 |

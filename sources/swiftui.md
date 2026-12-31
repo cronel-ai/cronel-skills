@@ -14,3 +14,10 @@
 | UIKit apps need the scene life cycle | https://developer.apple.com/documentation/technotes/tn3187-migrating-to-the-uikit-scene-based-life-cycle | iOS 27 SDK | 2026-12-31 |
 | iPhone apps built with the iOS 27 SDK can be resized | https://expo.dev/changelog/sdk-58 | iOS 27 | 2026-12-31 |
 | A cancelled load throws `URLError.cancelled` | https://developer.apple.com/documentation/foundation/urlerror/code/cancelled | current | 2026-12-31 |
+| iPhone Duo: size classes instead of device or orientation, Xcode 26 builds do not reach under the camera, bars at the side, icon and title, reserved regions, arrangement views | https://developer.apple.com/documentation/technologyoverviews/preparing-your-app-for-iphone-duo | iOS 27.1 | 2026-12-31 |
+| Upright bars need Xcode 27.1; where they appear; text-only and custom items stay horizontal; which items go into the menu first; `axisBehavior` | https://developer.apple.com/documentation/technologyoverviews/adjusting-bar-behavior-on-iphone-duo | iOS 27.1 | 2026-12-31 |
+| `ArrangementView`, its styles, and where not to use it | https://developer.apple.com/documentation/swiftui/arrangementview | iOS 27.1 | 2026-12-31 |
+| `reservedRegions` and its two kinds | https://developer.apple.com/documentation/swiftui/geometryproxy/reservedregions(kind:options:layoutdirectionbehavior:) | iOS 27.1 | 2026-12-31 |
+| `toolbarVerticalEdge`, `toolbarVerticalBehavior` | https://developer.apple.com/documentation/swiftui/environmentvalues/toolbarverticaledge, https://developer.apple.com/documentation/swiftui/view/toolbarverticalbehavior(_:) | iOS 27.1 | 2026-12-31 |
+| `topBarPinnedTrailing`, `visibilityPriority`, `ToolbarOverflowMenu` | https://developer.apple.com/documentation/swiftui/toolbaritemplacement/topbarpinnedtrailing, https://developer.apple.com/documentation/swiftui/toolbarcontent/visibilitypriority(_:), https://developer.apple.com/documentation/swiftui/toolbaroverflowmenu | iOS 27 | 2026-12-31 |
+| `swipeActionsContainer` for rows outside a `List` | https://developer.apple.com/documentation/swiftui/view/swipeactionscontainer() | iOS 27 | 2026-12-31 |

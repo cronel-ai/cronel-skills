@@ -3,7 +3,7 @@ name: logs-and-metrics
 description: Adds logs that lead to the cause, a few metrics that show the state, and alerts somebody will act on, without secrets or personal data. Use it when you add logging or monitoring, a fault could not be explained from the logs, or an alert fires too often.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Logs and metrics
@@ -22,12 +22,8 @@ Start from the question at three in the morning: what failed, for whom, since wh
 5. **Keep the metrics few.** Per endpoint or job: count, errors, duration. For everything that can fill up: how full it is, and the age of the oldest waiting item. For a scheduled job: the time of its last success. Durations need a histogram; an average hides the slow tenth.
 6. **Give labels only a handful of values.** A user id, an email address or a raw path makes a new series each time. Use `/orders/:id`, not `/orders/8231`.
 7. **Alert on what users feel**, and on silence, such as a job that did not run. Each alert says what it means, what to do first and who does it. If nobody acted on it in the last month, change it or delete it.
+8. **With a target such as 99.9%, alert on how fast the allowed errors are used up.** Wake somebody at 14.4 times the allowed rate over the last hour and the last five minutes. With little traffic one failure does that; send test requests.
 
-Changed recently:
-
-- OpenTelemetry announced in March 2026 that span events are deprecated. In new code, record an exception as a log record tied to the current span, not with `RecordException` or `AddEvent`.
-- Prometheus has stable native histograms since 3.8. They still need `scrape_native_histograms: true`.
-
-What may be stored about people, and for how long, belongs to the `privacy-basics` skill.
+For tracing, use the `opentelemetry` skill. What may be stored about people, and for how long, belongs to the `privacy-basics` skill.
 
 Done when you have caused the failure on purpose, and found its cause with nothing but the id and the logs.

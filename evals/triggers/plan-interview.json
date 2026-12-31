@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "I want to start a loyalty programme for our shop. Ask me everything you need to know until the idea is solid.",
+    "Grill me on this architecture. I want to know what I haven't thought of.",
+    "I have a rough idea for a booking app, but it's all still vague in my head. Help me think it through.",
+    "Before I write this plan up, find the holes in it with me, one question at a time."
+  ],
+  "stays_closed": [
+    "Users should be able to delete their account.",
+    "Here are my notes from the meeting, turn them into something the team can build from."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "The nightly sales import is always green, but Sundays are missing in the warehouse.",
+    "After a retry yesterday's orders are in the reporting table twice.",
+    "Set up a daily job that brings our Stripe payments into BigQuery and builds a revenue table."
+  ],
+  "stays_closed": [
+    "How much revenue did we make in November?",
+    "Send the welcome email from a queue instead of during the request."
+  ]
+}

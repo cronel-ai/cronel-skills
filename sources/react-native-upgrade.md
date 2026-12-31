@@ -22,3 +22,5 @@
 | Target 37: local network permission, `static final` fields | https://developer.android.com/about/versions/17/behavior-changes-17 | API 37 | 2026-12-31 |
 | Google Play requires target 36 since 31 August 2026 | https://support.google.com/googleplay/android-developer/answer/11926878 | current | 2026-12-31 |
 | Runtime version keeps updates away from builds they do not fit | https://docs.expo.dev/eas-update/runtime-versions/ | current | 2026-12-31 |
+| Difference between two templates as text, with binary blocks | https://github.com/react-native-community/rn-diff-purge/tree/diffs/diffs | 0.88.0 to 0.89.1, 0.86.0 to 0.89.1 | 2026-12-31 |
+| The wrapper task has to run a second time to renew all wrapper files | https://docs.gradle.org/current/userguide/gradle_wrapper.html#sec:upgrading_wrapper | Gradle 9.9 | 2026-12-31 |

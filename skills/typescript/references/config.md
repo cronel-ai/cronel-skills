@@ -29,7 +29,9 @@ Tools that call the compiler from code break first. 7.0 had no such interface an
 }
 ```
 
-`tsc` is then version 7, `tsc6` is version 6, and the linter finds the old interface. Check the framework, the code generators and the editor in the same way. Go through 6.0 with no `ignoreDeprecations` left, then to 7.
+`tsc` is then version 7, `tsc6` is version 6, and the linter finds the old interface.
+
+These also need 6 under the name `typescript`: Angular 22 (`>=6.0 <6.1`), ts-jest 29, typedoc 0.28, `@astrojs/check` 0.9 and vue-tsc 3. The last one does not say so in its peer range; it opens a file that 7 no longer ships. svelte-check 4.8 takes 7.1 as an experiment, not 7.0. Check every other framework, code generator and the editor in the same way. Go through 6.0 with no `ignoreDeprecations` left, then to 7.
 
 ## Which `module`
 

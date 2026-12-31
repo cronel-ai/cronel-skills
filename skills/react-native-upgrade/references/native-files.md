@@ -1,6 +1,12 @@
 # Native files
 
-For projects that keep `ios/` and `android/` in git. The Upgrade Helper of the React Native community (or Expo's native upgrade page for Expo projects) shows the difference between two templates. Your project has its own changes on top, so apply the difference by hand.
+For projects that keep `ios/` and `android/` in git. The Upgrade Helper of the React Native community shows the difference between two templates on a web page. The same as plain text, with your two versions:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/react-native-community/rn-diff-purge/diffs/diffs/0.88.0..0.89.1.diff
+```
+
+Expo projects use Expo's native upgrade page instead. Paths begin with `RnDiffApp/`; read your app's name there, and in a monorepo the folder of the app. Do not run it through `git apply`: your project has its own changes on top, so take it over by hand. A `GIT binary patch` block is a file you cannot copy from text. For `gradle-wrapper.jar`, let Gradle write it, with `./gradlew wrapper --gradle-version <version>` in `android/`. Run it twice; only the second run renews the jar.
 
 For every file in the diff decide: take it, already there, or not for us. Write down the third kind with the reason.
 

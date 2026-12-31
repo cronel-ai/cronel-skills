@@ -17,6 +17,7 @@ a.add_argument("--model", default="claude-sonnet-5-6")
 a.add_argument("--judge", default="claude-sonnet-5-6")
 a.add_argument("--jobs", type=int, default=3)
 a.add_argument("--named", action="store_true", help="name the skill in the instructions of both arms")
+a.add_argument("--keep", action="store_true", help="keep the folder of each run and print where it is")
 a.add_argument("--no-shell", action="store_true", help="leave out the cases tagged shell; no Bash is granted")
 o = a.parse_args()
 
@@ -45,7 +46,7 @@ with tempfile.TemporaryDirectory(prefix="skills-") as t:
             p.write_text(p.read_text().replace("---\n", "---\nappend_system_prompt: \"This project's guide says: use the skill %s before you start.\"\n" % skill_of(c), 1))
     out = t / "result.json"
     subprocess.run(["claude", "plugin", "eval", str(t), "--runs", str(o.runs), "--model", o.model, "--judge-model", o.judge, "-j", str(o.jobs),
-                    "--scaffold", "--trust-plugin", "--no-publish", "--threshold", "0", "--json", str(out), "--allow-tools"] + tools, cwd=t)
+                    "--scaffold", "--trust-plugin", "--no-publish", "--threshold", "0", "--json", str(out)] + (["--keep-temp"] if o.keep else []) + ["--allow-tools"] + tools, cwd=t)
     if not out.exists():
         sys.exit("no result was written")
     raw = json.loads(out.read_text())
@@ -54,7 +55,7 @@ with tempfile.TemporaryDirectory(prefix="skills-") as t:
             for r in runs:
                 if r.get("error"):
                     print("ERROR", c["name"], arm, r["error"][:200])
-                print(c["name"], arm, r["score"], {g["name"]: g.get("passed") for g in r["graders"]})
+                print(c["name"], arm, r["score"], {g["name"]: g.get("passed") for g in r["graders"]}, r["tracePath"] if o.keep else "")
 now = datetime.datetime.now()
 keep = ROOT / "evals/runs"
 keep.mkdir(exist_ok=True)

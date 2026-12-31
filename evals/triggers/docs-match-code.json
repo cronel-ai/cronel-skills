@@ -2,7 +2,8 @@
   "opens": [
     "I renamed the --out flag to --target. Is that mentioned anywhere else?",
     "The setup steps in the README don't work any more, fix them.",
-    "Before I commit: did my change make any comments wrong?"
+    "Before I commit: did my change make any comments wrong?",
+    "The flow chart in our docs still shows the old queue, draw it the way it works now."
   ],
   "stays_closed": [
     "Write the release notes for version 2.4.",

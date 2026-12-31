@@ -3,7 +3,7 @@ name: web-performance
 description: Makes a web page load, react and hold still faster by reading real-user numbers first, finding the slow part of the metric and proving the gain. Use it when a page feels slow, a Core Web Vitals or Lighthouse result is bad, the layout jumps, clicks lag, or you add a hero image, a font or a third-party script.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Web performance

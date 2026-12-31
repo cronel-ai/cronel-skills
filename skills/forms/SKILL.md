@@ -3,7 +3,7 @@ name: forms
 description: Builds forms that keep what people typed, check it at the right moment, say how to fix a mistake and send only once. Use it when you add or change a form, sign-up, checkout, settings or search screen, or when people report lost input, double orders, error messages they do not understand or autofill that does not work.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Forms
@@ -15,7 +15,7 @@ The worst thing a form can do is throw away what somebody typed. The second wors
 3. **Describe each field to the browser:** a visible label, `name`, `type`, `autocomplete`, `inputmode`. Take the values from `references/fields.md`.
 4. **Check at the right moment.** Say nothing while someone types for the first time, and nothing when they leave an empty field. Check everything on submit. After that, check a wrong field again as it changes, so that the message disappears when the mistake does.
 5. **Check on the server too, with the same rules.** The browser check is a comfort; anyone can skip it. Bring server errors back to the field they belong to.
-6. **Write messages that say what to do:** "Enter a date after 3 March", not "Invalid date". Put the message at the field and move focus to the first wrong one. How to connect message and field: the `accessibility-check` skill.
+6. **Write messages that say what to do:** "Enter a date after 3 March", not "Invalid date". Put the message at the field and move focus to the first wrong one. Connect the two with `aria-invalid="true"` and `aria-describedby`, only while the message shows; the `accessibility-check` skill has the example.
 7. **Keep the input, whatever happens:** a server error, no network, an expired session, the back button. In React 19 a form with `action={fn}` clears its uncontrolled fields when `fn` returns, also when it returns an error. Send the values back:
    ```jsx
    const [state, action, pending] = useActionState(save, { values: {}, errors: {} });

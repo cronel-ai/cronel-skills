@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "The order status is updated in the service but our component template keeps showing the old one until I click somewhere.",
+    "Take our ng workspace from 20 to 22.",
+    "Add a standalone component that loads the customer list with httpResource.",
+    "After deploying the server-rendered app every page answers 400."
+  ],
+  "stays_closed": [
+    "Fix these type errors in our Express server without casting everything.",
+    "Our sign-up form loses everything people typed when saving fails."
+  ]
+}

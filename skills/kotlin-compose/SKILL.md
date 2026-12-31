@@ -1,9 +1,9 @@
 ---
 name: kotlin-compose
-description: Writes and repairs Jetpack Compose screens with state in the right place, effects that end, and little recomposition. Use it when a screen loses its input after rotation, runs an effect twice or never, scrolls badly, or recomposes all the time.
+description: Writes and repairs Jetpack Compose screens with state in the right place, effects that end, and little recomposition. Use it when a screen loses its input after rotation, runs an effect twice or never, scrolls badly, recomposes all the time, or lies under the system bars or the keyboard.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Jetpack Compose
@@ -34,12 +34,14 @@ A composable can run at any time, many times, or be dropped halfway. Code is rig
    | Screen visible or in front | `LifecycleStartEffect`, `LifecycleResumeEffect` |
 
 7. **Give rows a key** from the data, unique and of a type that fits into a `Bundle`, and a `contentType` when the rows differ.
-8. **Measure before you tune,** in a release build with R8. Debug builds are far slower. See `references/performance.md`.
+8. **Handle each screen edge once.** The padding a `Scaffold` hands you is not applied for you. Before you touch system bars or the keyboard, read `references/insets.md`.
+9. **Measure before you tune,** in a release build with R8. Debug builds are far slower. See `references/performance.md`.
 
 Traps:
 
 - `remember { mutableStateOf(user.name) }` keeps the first name for good. Use `remember(user.id) { … }`.
 - `LaunchedEffect(Unit)` with a callback inside uses the first callback. Wrap it with `rememberUpdatedState`.
+- A `LaunchedEffect` in a row does not mean the row was seen: lists compose rows ahead. Use `Modifier.onVisibilityChanged` (Compose 1.9).
 - A one-time message in a `StateFlow` appears again after rotation. Remove it from the state once it was shown.
 
 Done when the screen keeps its input after rotation and after `adb shell am kill com.example.app` in the background, and every effect you wrote ends when you leave.

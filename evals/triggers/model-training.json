@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Our churn classifier has 97% in the notebook and is useless with real customers.",
+    "Fine-tune a small open model on our 3,000 support answers.",
+    "Predict next week's orders per shop from two years of sales."
+  ],
+  "stays_closed": [
+    "Which of these two hosted models answers our support questions better?",
+    "How many customers did we lose in October, and in which plan?"
+  ]
+}

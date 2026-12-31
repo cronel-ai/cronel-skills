@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Let the user pick a folder in our Electron app and list its files in the window.",
+    "Our Tauri app works in development, but the built one has no styles.",
+    "After updating Electron the preload script says Buffer is not defined.",
+    "Add automatic updates to the Mac and Windows version of our desktop app."
+  ],
+  "stays_closed": [
+    "Build the macOS settings window in SwiftUI.",
+    "Set up sign-in with sessions for our web app."
+  ]
+}

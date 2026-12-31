@@ -40,7 +40,7 @@ A lawyer says which ones apply. Build it so that an answer takes days, not weeks
 |---|---|---|
 | EU (GDPR) | one month; two more for complex cases if you say so within the first | 72 hours after noticing, unless a risk is unlikely |
 | California (CCPA) | 45 calendar days; 45 more if you say so | ask the lawyer |
-| Türkiye (KVKK) | 30 days | as soon as possible; ask the lawyer for the current limit |
+| Türkiye (KVKK) | 30 days | 72 hours after noticing (board decision 2019/10); the people affected as soon as reasonably possible |
 
 An EU reform that touches these rules (procedure 2025/0360) was still in Parliament at the end of 2026. Check where it stands.
 

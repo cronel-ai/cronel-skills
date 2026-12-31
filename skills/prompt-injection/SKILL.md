@@ -3,7 +3,7 @@ name: prompt-injection
 description: Designs and tests features that put emails, web pages, documents or messages in front of a language model, so that hidden instructions cannot make it act or leak. Use it when you build a chatbot, summary, agent, document search or tool-calling feature that reads text from outside.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Prompt injection

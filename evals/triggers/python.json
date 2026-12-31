@@ -1,6 +1,6 @@
 {
   "opens": [
-    "Our FastAPI app hangs for everyone while one report is generated.",
+    "Our asyncio service stops answering everybody while it reads one big file.",
     "pip says error: externally-managed-environment, how do I install this?",
     "The nightly job is off by one hour since the clocks changed, it uses datetime.now()."
   ],

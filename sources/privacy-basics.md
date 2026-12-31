@@ -7,3 +7,6 @@
 | California: 45 calendar days, 45 more with notice | https://cppa.ca.gov/faq.html | current | 2026-12-31 |
 | Türkiye: at the latest within thirty days (article 13); breach within the shortest time (article 12) | https://www.kvkk.gov.tr/Icerik/6649/Personal-Data-Protection-Law | Law 6698, English text | 2026-12-31 |
 | `pg_constraint` columns used in the query | https://www.postgresql.org/docs/current/catalog-pg-constraint.html | 18 | 2026-12-31 |
+| Türkiye: "the shortest time" in article 12 means 72 hours after learning of the breach, for the notice to the board; reasons for a delay must be given | https://www.kvkk.gov.tr/Icerik/5362/Veri-Ihlali-Bildirimi | board decision 2019/10 of 24 January 2019 | 2026-12-31 |
+
+California's limit for telling people about a breach (Civil Code 1798.82) is not in the table: the official page could not be opened on this day.

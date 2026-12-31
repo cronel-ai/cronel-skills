@@ -3,7 +3,7 @@ name: privacy-basics
 description: Maps which personal data a feature collects, why, where it goes, who sees it and how long it stays, and builds deletion and export that really work. Use it when you add a form field, profile, analytics, logging, an outside service or a delete-account button.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Privacy basics

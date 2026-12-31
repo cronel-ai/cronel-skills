@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "The mail job sometimes fails with ActiveRecord::RecordNotFound right after somebody signs up.",
+    "bundle update changed half of schema.rb and I have not touched the database.",
+    "Our webhook to the partner arrives empty since we moved to Ruby 4, the code is plain Net::HTTP.",
+    "Add an ActiveRecord model for invoices with a controller, customers must only see their own."
+  ],
+  "stays_closed": [
+    "The nightly job ran twice and sent every customer two invoices, how do we stop that in general?",
+    "Rename a column in our Postgres table without taking the site down."
+  ]
+}

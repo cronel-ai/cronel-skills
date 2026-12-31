@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "My watch on the customerId prop never fires.",
+    "In our Nuxt shop the products are requested twice, once on the server and again in the browser.",
+    "When I click from one order to the next, the page still shows the first one. It is a <script setup> component.",
+    "The API key from the environment is empty after we deploy the Nuxt app."
+  ],
+  "stays_closed": [
+    "This React list renders again on every key press.",
+    "Translate the menu and the error messages into German."
+  ]
+}

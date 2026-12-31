@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Everyone is talking about hacked npm packages. How do we make sure npm install can't hurt us?",
+    "One of the packages in our lock file was compromised yesterday, what do we do now?",
+    "Our CI runs npm install with the publish token in the environment. Is that a problem?",
+    "Can we stop new package versions from landing on the day they are released?"
+  ],
+  "stays_closed": [
+    "Move us to the new major version of the date library.",
+    "Is this skill from GitHub safe to install?"
+  ]
+}

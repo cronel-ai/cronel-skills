@@ -22,3 +22,10 @@
 | Review can take seven days or longer | https://support.google.com/googleplay/android-developer/answer/9859751 | current | 2026-12-31 |
 | Declarations in "App content", access for reviewers | https://support.google.com/googleplay/android-developer/answer/9859455 | current | 2026-12-31 |
 | Account deletion in the app and by web link | https://support.google.com/googleplay/android-developer/answer/13327111 | current | 2026-12-31 |
+| Built with the iOS 27 SDK, an app without one of the four launch screen keys is refused | https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27-release-notes , item 168247372 | iOS 27.0 | 2026-12-31 |
+| Expanded tracking prompt required in France, Germany, Italy, Poland and Romania | https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27_2-release-notes , item 179504171 | iOS 27.2 | 2026-12-31 |
+| App Store: name and subtitle 30 characters | https://developer.apple.com/help/app-store-connect/reference/app-information/app-information | current | 2026-12-31 |
+| App Store: keywords 100 bytes, promotional text 170, description and news 4,000 characters | https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information | current | 2026-12-31 |
+| Google Play: 30, 80 and 4,000 characters | https://support.google.com/googleplay/android-developer/answer/9859152 | current | 2026-12-31 |
+| Google Play: no emoji, rankings, prices, unattributed praise, word lists | https://support.google.com/googleplay/android-developer/answer/9898842 | current | 2026-12-31 |
+| Google Play: two to eight phone screenshots | https://support.google.com/googleplay/android-developer/answer/9866151 | current | 2026-12-31 |

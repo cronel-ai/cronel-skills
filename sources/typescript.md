@@ -4,6 +4,8 @@
 | Go rewrite, new defaults, removed options, 7.0 without an interface, side-by-side install with `tsc6` | https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/ | 7.0 | 2026-12-31 |
 | `types` is `[]`, `rootDir`, TS5112, `ignoreDeprecations` | https://devblogs.microsoft.com/typescript/announcing-typescript-6-0/ | 6.0 | 2026-12-31 |
 | typescript-eslint needs TypeScript 6 or older as `typescript`; range `>=4.8.4 <6.1.0` | https://typescript-eslint.io/users/dependency-versions , npm registry entry of typescript-eslint | 8.79.0 | 2026-12-31 |
+| Peer ranges: ts-jest 29.4.16 `<7`, typedoc 0.28.20 up to `6.0.x`, @astrojs/check 0.9.12 `^5 \|\| ^6`, svelte-check 4.8.2 `^7.1.0` allowed, @angular/compiler-cli 22.3.4 `>=6.0 <6.1` | npm registry entries, https://angular.dev/reference/versions | as named | 2026-12-31 |
+| vue-tsc loads `typescript/lib/tsc`, which 7 does not export; its range is only `>=5.0.0` | https://github.com/vuejs/language-tools/blob/master/packages/tsc/index.ts , npm registry entry of vue-tsc | 3.4.5 | 2026-12-31 |
 | `module: preserve` implies `moduleResolution: bundler`; `nodenext` implies its own | https://www.typescriptlang.org/docs/handbook/modules/reference.html | current | 2026-12-31 |
 | Members of `strict`; `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`, `verbatimModuleSyntax`, `erasableSyntaxOnly` | https://www.typescriptlang.org/tsconfig/ | current | 2026-12-31 |
 | Method syntax is left out of `strictFunctionTypes` | https://www.typescriptlang.org/tsconfig/#strictFunctionTypes | current | 2026-12-31 |

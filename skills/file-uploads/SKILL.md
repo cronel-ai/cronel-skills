@@ -3,7 +3,7 @@ name: file-uploads
 description: Accepts, stores and serves uploaded files with limits that hold, safe names, signed direct upload and an access check on every download. Use it when you add an avatar, attachment, import, video or document upload, or when large uploads fail or stop halfway.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # File uploads
@@ -11,7 +11,7 @@ metadata:
 Everything the browser says about a file is a claim: its name, its type and its size. Check what arrived.
 
 1. **Settle the facts first:** who uploads, which types, how large, who may download, how long it is kept. Ask if it is not written anywhere.
-2. **Set the size limit where the bytes arrive,** at the proxy, the framework and the storage. `Content-Length` and a check in the browser are only hints, so count while reading and stop at the limit. Add a limit per account. Many hosting platforms refuse bodies above a few megabytes; look it up, because it decides if you need step 5.
+2. **Set the size limit where the bytes arrive,** at the proxy, the framework and the storage. `Content-Length` and a check in the browser are only hints, so count while reading and stop at the limit. Several frameworks have no limit for files, and some hosting platforms refuse a few megabytes: **before you set the limit, read `references/framework-limits.md`.** Add a limit per account.
 3. **Decide the type from the content.** Keep a short list of allowed types and set the extension yourself. Encode images again: this removes hidden content, and with most libraries the location data too (check). SVG and HTML can run scripts; do not show them from your own domain.
 4. **Make the name yourself.**
    ```ts

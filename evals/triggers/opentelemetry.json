@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Set up tracing so we can follow one request from the web app to the database.",
+    "The spans of our worker never show up, only those of the API.",
+    "Our collector config still has a batch processor and prints a warning.",
+    "After the upgrade to version 3 of the tracing SDK, sdk-trace-base cannot be found."
+  ],
+  "stays_closed": [
+    "Which log lines should our payment service write?",
+    "The site has been down for ten minutes, help."
+  ]
+}

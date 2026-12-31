@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "The app keeps its notes in a local .db file. Make the title column unique without losing anything.",
+    "Our little server sometimes answers \"database is locked\" when two people save at once.",
+    "Back up the desktop app's database file every night while it is running."
+  ],
+  "stays_closed": [
+    "The orders query in Postgres takes eight seconds.",
+    "Sync the phone's local data with the server after it was offline."
+  ]
+}

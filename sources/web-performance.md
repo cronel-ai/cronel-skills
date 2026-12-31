@@ -14,5 +14,7 @@
 | LCP and event timing in all browsers since December 2025; layout shift not | https://developer.mozilla.org/en-US/docs/Web/API/LargestContentfulPaint , https://developer.mozilla.org/en-US/docs/Web/API/PerformanceEventTiming , https://developer.mozilla.org/en-US/docs/Web/API/LayoutShift | Baseline 2025 | 2026-12-31 |
 | Fonts: WOFF2, preload with care, `crossorigin` | https://web.dev/articles/font-best-practices , https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel/preload | current | 2026-12-31 |
 | `unload` keeps a page out of the back/forward cache | https://web.dev/articles/bfcache | current | 2026-12-31 |
+| Speculation rules: what they do, addresses to leave out, `prerenderingchange` | https://developer.mozilla.org/en-US/docs/Web/API/Speculation_Rules_API | current | 2026-12-31 |
+| Prefetch in Chrome 110 and Safari 27.3, `where` and `eagerness` in Chrome 121, prerender only in Chrome, nothing in a released Firefox | https://github.com/mdn/browser-compat-data | 8.1.14 | 2026-12-31 |
 | Next.js image: `priority` out of date, `sizes` | https://nextjs.org/docs/app/api-reference/components/image | 16.5 | 2026-12-31 |
 | INP measures up to the next paint, not later effects such as requests | https://web.dev/articles/inp | current | 2026-12-31 |

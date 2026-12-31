@@ -11,3 +11,6 @@
 | `<bdi>` and `dir="auto"` around unknown text | https://www.w3.org/International/articles/inline-bidi-markup/ | current | 2026-12-31 |
 | Logical properties | https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_logical_properties_and_values | current | 2026-12-31 |
 | Smallest width of a flex child | https://www.w3.org/TR/css-flexbox-1/#min-size-auto | level 1 | 2026-12-31 |
+| i18next: key endings, `_zero` for 0 in every language, `count`, fallback to `_other` since 27.1 | https://www.i18next.com/translation-function/plurals | 27.2 | 2026-12-31 |
+| `Temporal` in all main browsers since 14 December 2026 (Chrome 144, Firefox 139, Safari 27.3); Node 25 does not have it | https://webstatus.dev/features/temporal , tried in Node 25.2.1 | current | 2026-12-31 |
+| `Temporal.PlainDate` is a date without a time zone | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/PlainDate | current | 2026-12-31 |

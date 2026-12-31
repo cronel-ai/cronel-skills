@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "After the pip update our API answers 422 to clients that send null, it worked last month.",
+    "Add an endpoint that streams a big CSV export. We use Depends(get_session) with SQLAlchemy.",
+    "The PATCH route with the Pydantic model wipes the fields the app didn't send.",
+    "Our API built with APIRouter gets stuck for everybody while one request calls a slow service."
+  ],
+  "stays_closed": [
+    "Our Python script crashes with a time zone error when the clocks change.",
+    "Write down what our new public REST interface should look like before we build it."
+  ]
+}

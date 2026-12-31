@@ -6,7 +6,7 @@ Read the part you are changing. The project's own rules, or a law it works under
 
 - NIST changed its advice in 2025 (SP 800-63B-4): at least 15 characters when the password is the only factor, 8 when there is a second one. Allow at least 64. No rules about capitals and symbols, no forced change every few months. Compare new passwords with a list of leaked and common ones.
 - bcrypt uses only the first 72 bytes. Python's `bcrypt` 5.0 raises an error for longer input; older versions cut it silently. For new code take the library's Argon2id defaults, and rehash at the next sign-in when the settings change.
-- Slow down guesses per account and per source. A hard lock lets anybody lock out somebody else.
+- Slow down guesses per account and per source, and count them in a store that all instances share. Take the source address from your own proxy; a client can write `X-Forwarded-For` itself. A hard lock lets anybody lock out somebody else.
 - Sign-in, sign-up and reset give the same answer, in about the same time, whether or not the account exists. When there is no account, hash a dummy password anyway.
 
 ## Reset and change of address

@@ -9,6 +9,9 @@
 | `route.fulfill`, `route.abort`, service workers hide requests | https://playwright.dev/docs/network , https://playwright.dev/docs/api/class-route | current | 2026-12-31 |
 | `context.setOffline` | https://playwright.dev/docs/api/class-browsercontext | current | 2026-12-31 |
 | A flex child does not shrink below its content | https://www.w3.org/TR/css-flexbox-1/#min-size-auto | level 1 | 2026-12-31 |
+| Status messages reach a screen reader without getting the focus | https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html | WCAG 2.2, 4.1.3 | 2026-12-31 |
+| A live region has to exist before its text changes; `role="status"` and `role="alert"` | https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions | current | 2026-12-31 |
+| `tabular-nums` gives all digits the same width | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-numeric | current | 2026-12-31 |
 | `overflow-wrap: anywhere` | https://developer.mozilla.org/en-US/docs/Web/CSS/overflow-wrap | current | 2026-12-31 |
 
 The 300 ms before a placeholder and the ten seconds before a message are our own rule of thumb, not a measured limit.

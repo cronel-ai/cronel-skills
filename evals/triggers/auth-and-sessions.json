@@ -1,12 +1,12 @@
 {
   "opens": [
     "Add a forgot password flow to our app.",
-    "GET /api/orders/:id returns the order, can you make sure customers only see their own?",
     "After I log out, the old token still works in Postman.",
-    "We want people to sign in with a passkey instead of a password."
+    "We want people to sign in with a passkey instead of a password.",
+    "People should stay signed in for 30 days, but we must be able to throw someone out at once."
   ],
   "stays_closed": [
-    "Our Stripe key ended up in the repo, what now?",
-    "The login button is not aligned with the email field on small screens."
+    "Members may read a project, only owners may delete it.",
+    "Our Stripe key ended up in the repo, what now?"
   ]
 }

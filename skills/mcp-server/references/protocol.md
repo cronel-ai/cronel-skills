@@ -17,6 +17,15 @@ Deprecated: roots, sampling, protocol logging and dynamic client registration, w
 
 Old clients still exist. An SDK that serves both kinds is easier than writing it yourself. An unsupported version gets error `-32022` with the list of supported ones.
 
+## The SDKs
+
+| | New | Old |
+|---|---|---|
+| TypeScript | `@modelcontextprotocol/server`, `@modelcontextprotocol/client` (2.x) | `@modelcontextprotocol/sdk` is 1.x and gets only fixes, promised until at least January 2027 |
+| Python | `mcp` 2.x: `from mcp.server import MCPServer` | `from mcp.server.fastmcp import FastMCP` fails in 2.x |
+
+Most examples show the old names. In an existing project stay with its major version, unless the task is the upgrade. Then follow the migration guide in the SDK's repository.
+
 ## State between calls
 
 - Return a handle, such as `basket_id`, and take it as an argument. Make it impossible to guess, let it expire, and check on every call that it belongs to this user. Holding a handle is no proof of identity.

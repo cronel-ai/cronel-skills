@@ -51,6 +51,19 @@ In Next.js 16, `priority` on `next/image` is out of date. Use `loading="eager"` 
 - Third-party scripts are often the largest part. List each one with its size and its owner, and ask which can go. That is the person's decision.
 - `async` or `defer` for every script in the `<head>`.
 
+## The next page
+
+On a site where a click loads a whole new page, the browser can fetch it before the click:
+
+```html
+<script type="speculationrules">
+{ "prefetch": [{ "eagerness": "moderate", "where": { "and": [
+  { "href_matches": "/*" }, { "not": { "href_matches": "/logout" } } ] } }] }
+</script>
+```
+
+Chrome does this, Safari since 27.3; Firefox skips it. Leave out every address that changes something when it is opened: sign-out, language, add to cart. `prerender` (Chrome only) also runs the scripts of the page, so visits are counted that never happened, unless the code waits for `prerenderingchange`. A framework that fetches links itself does not need this.
+
 ## Back and forward
 
 A page that the browser keeps in memory comes back at once. It is left out when it listens to `unload`. Use `pagehide` instead, and test it in the Application panel under "Back/forward cache".

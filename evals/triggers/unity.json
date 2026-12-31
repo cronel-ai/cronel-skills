@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "After I renamed a [SerializeField] in Enemy.cs, all my prefabs lost their values. Fix it.",
+    "Our score starts with the old number when I press Play the second time. It's a MonoBehaviour with a static field.",
+    "Run the edit mode tests of this game from the command line and fix what fails.",
+    "rigidbody.velocity no longer compiles since we moved the game to a newer editor."
+  ],
+  "stays_closed": [
+    "Our ASP.NET API saves the order twice when the client retries.",
+    "The list on our Android screen stutters when I scroll."
+  ]
+}

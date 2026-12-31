@@ -2,7 +2,8 @@
   "opens": [
     "The text field on our iPhone settings screen loses what I typed whenever the list refreshes.",
     "After switching to Xcode 27 my view ignores the value I set in init.",
-    "This screen loads the profile again every time I come back to it."
+    "This screen loads the profile again every time I come back to it.",
+    "On the unfolded iPhone Duo our toolbar buttons are missing at the side."
   ],
   "stays_closed": [
     "Write an actor for our Swift command line tool that limits parallel downloads.",

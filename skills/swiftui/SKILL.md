@@ -1,9 +1,9 @@
 ---
 name: swiftui
-description: Writes and repairs SwiftUI views with one clear owner for each state, stable identity, work that is cancelled in time, and few updates. Use it when a view shows old data, loses its state, reloads too often, scrolls badly, or stops compiling with a newer Xcode.
+description: Writes and repairs SwiftUI views with one clear owner for each state, stable identity, work that is cancelled in time, and few updates. Use it when a view shows old data, loses its state, reloads too often, scrolls badly, stops compiling with a newer Xcode, or has to fit the folding iPhone Duo.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # SwiftUI
@@ -33,12 +33,14 @@ A view is a short-lived description. SwiftUI keeps the state, and finds it again
    ```
    A cancelled `URLSession` request throws `URLError.cancelled`, which is why the last line asks.
 6. **Move heavy work off the main actor** on purpose. `async` alone does not do it; `references/performance.md` shows what does.
-7. **Check all states** in previews or on the simulator: empty, loading, error, long text, largest text size, dark mode, right to left.
+7. **Let the size decide the layout,** not the device model. For iPhone Duo read `references/iphone-duo.md` first.
+8. **Check all states** in previews or on the simulator: empty, loading, error, long text, largest text size, dark mode, right to left.
 
 Traps:
 
-- `.task` runs again when someone comes back to the screen. Do not reload what is still fresh.
+- `.task` runs again when someone comes back. Do not reload what is still fresh.
 - `AnyView` and `.id(UUID())` "fix" an update fault by throwing the view away each time.
 - Sheets: use `sheet(item:)`, not a flag plus a separate value. The two can disagree.
+- `swipeActions` in a `ScrollView` instead of a `List` need `.swipeActionsContainer()` on the scroll view (iOS 27).
 
 Done when the fault no longer appears after going away and back, turning the phone, and changing the data while the view is open.

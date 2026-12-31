@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Add a settings page to our small plugin where the shop owner can enter the delivery price.",
+    "Since the site updated itself, our custom Gutenberg block does nothing when you click it in the editor.",
+    "The WP REST route in our plugin says I am logged out although I am the administrator.",
+    "Our WooCommerce snippet that reads the order meta returns nothing on the new shop."
+  ],
+  "stays_closed": [
+    "Make this contact form tell people which field is wrong before they send it.",
+    "The Eloquent model for invoices should not show the bank account in the JSON."
+  ]
+}

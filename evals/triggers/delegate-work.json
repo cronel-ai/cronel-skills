@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Use a few subagents to go through these forty modules and collect every place that reads the old setting.",
+    "Have another agent write the importer while you carry on with the screen.",
+    "Don't fill this chat with logs. Let a helper read them and tell me what's in there.",
+    "Share this research out between several helpers and put the answers together for me."
+  ],
+  "stays_closed": [
+    "Turn this spec into tickets that three of us can work on in parallel.",
+    "I need a second checkout of this repo with its own database and ports."
+  ]
+}

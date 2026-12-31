@@ -3,7 +3,7 @@ name: python
 description: Writes Python that fits the project's version and tools, with checked types, honest error handling, safe subprocess calls, correct time zones and async code that does not lose work. Use it when you write, fix or upgrade Python code, set up its environment or packages, or see a bug with dates, asyncio or a child process.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Python
@@ -35,6 +35,6 @@ Traps:
 - `Decimal(0.1)` copies the error of the float. Use `Decimal("0.1")`.
 - `open(path)` depends on the machine before 3.15. Pass `encoding="utf-8"`.
 
-Check it: the project's linter, its type checker, then its tests with `-W error::DeprecationWarning`.
+Check it: the project's linter, its type checker, then its tests with `-W error::DeprecationWarning`. Format only with the tool the project uses, and only the files you changed.
 
 Done when all three pass on the oldest supported version, or you have said which version you could not run.

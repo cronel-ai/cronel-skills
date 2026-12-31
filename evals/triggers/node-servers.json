@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "After moving from Express 4 to 5 the route app.get('*') crashes at start and req.body is undefined.",
+    "Our Fastify API returns the proxy's address for request.ip since the last npm update.",
+    "The ValidationPipe in our Nest app lets wrong items in the list through.",
+    "Every deploy of our Hono API drops a few requests, and now and then the load balancer shows a 502."
+  ],
+  "stays_closed": [
+    "The server component in our Next.js page shows old data after saving.",
+    "TypeScript says this generic type is not assignable, please fix it without any."
+  ]
+}

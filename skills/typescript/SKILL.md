@@ -3,7 +3,7 @@ name: typescript
 description: Writes TypeScript whose types tell the truth, with data from outside checked at the border, no any, states modelled as unions and settings that fit the installed compiler. Use it when you write or fix .ts or .tsx code, get a type error you are tempted to cast away, change tsconfig or upgrade the compiler.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # TypeScript

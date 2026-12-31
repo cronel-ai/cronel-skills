@@ -14,7 +14,9 @@ BANNED = [
 ]
 # The skills whose subject is these files or products may name them.
 MAY_NAME = {"write-agents-md": {"claude"}, "write-a-skill": {"claude", "codex"}, "skill-audit": {"claude", "codex"}, "repo-map": {"claude"}, "rules-checklist": {"claude"},
-            "llm-cost": {"claude", "gpt", "gemini"}, "mcp-server": {"claude", "codex"}, "parallel-worktrees": {"claude"}}
+            "llm-cost": {"claude", "gpt", "gemini"}, "mcp-server": {"claude", "codex"}, "parallel-worktrees": {"claude"},
+            "untrusted-repo": {"claude", "codex", "cursor", "gemini"}, "agent-loop": {"claude", "gpt", "gemini"},
+            "prompt-writing": {"claude", "gpt", "gemini"}}
 SHOW_BAD = {"skill-audit", "secrets-hygiene"}  # they quote what they warn about
 
 

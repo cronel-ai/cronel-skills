@@ -21,3 +21,7 @@
 | Test links from Notes; the address bar never opens the app | https://developer.apple.com/documentation/technotes/tn3155-debugging-universal-links | current | 2026-12-31 |
 | Links with the scene life cycle, `RCTLinkingManager`; `simctl openurl` and `am start` | https://reactnative.dev/docs/linking | 0.89 | 2026-12-31 |
 | App Links: `autoVerify`, key of Play App Signing, `pm` commands | https://developer.android.com/training/app-links/verify-applinks and https://docs.expo.dev/linking/android-app-links/ | current | 2026-12-31 |
+| Form sheet: heights, order checked only in development, three heights on Android, start height, background; large title and search field with `contentInsetAdjustmentBehavior`; transparent header | https://reactnavigation.org/docs/native-stack-navigator | 7.x | 2026-12-31 |
+| Native tabs: import, five tabs on Android, icons are not scaled on iOS, no web, may change in a minor release, `react-native-screens` 4.30 | https://reactnavigation.org/docs/native-bottom-tab-navigator | 7.x | 2026-12-31 |
+| Native tabs in Expo Router: import by SDK, five tabs, no header, no measurable height, safe area, first scroll view, `FlatList`, `disableTransparentOnScrollEdge` | https://docs.expo.dev/router/advanced/native-tabs/ | SDK 58 | 2026-12-31 |
+| Sheets in Expo Router: `flex: 1` does not work with `fitToContents`, anchor behind a sheet opened by a link | https://docs.expo.dev/router/advanced/modals/ | SDK 58 | 2026-12-31 |

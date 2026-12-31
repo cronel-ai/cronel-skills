@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Our iPhone app closes whenever the shared Kotlin code has no network. Android is fine.",
+    "The Android build of the shared module fails since we went to version 9 of the Gradle plugin.",
+    "Write the date formatting once in commonMain so that both apps use it.",
+    "How do I listen to this Kotlin Flow from our SwiftUI view?"
+  ],
+  "stays_closed": [
+    "This Compose screen redraws the whole list whenever one row changes.",
+    "Swift 6 complains that this class is not Sendable."
+  ]
+}

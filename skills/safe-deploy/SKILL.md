@@ -3,7 +3,7 @@ name: safe-deploy
 description: Brings a change live in small steps, with a health check, a limit that means going back, and a way back that was tried, and only after the person has said yes. Use it when something is about to go to production or staging, or when you plan the order of a schema change, new code and a feature flag.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Safe deploy
@@ -13,7 +13,7 @@ Two questions come before every deploy: how will we notice within minutes that i
 **Nothing goes live without the person's yes.** Ask with the facts: which commit, which environment, what users will notice, how to go back. A yes counts for this version and this environment, once. A yes for staging is not one for production.
 
 1. **Use the way the project already deploys.** Read its scripts and pipeline. Do not start a second way by hand.
-2. **See what really goes out.** Ask the running service for its version, then `git log --oneline <live commit>..<new commit>`. Often other people's work rides along. Name it in the question.
+2. **See what goes out.** Ask the running service for its version, then `git log --oneline <live commit>..<new commit>`. Often other people's work rides along. Name it in the question.
 3. **Put it in order.** For a while the old and the new version run at the same time, also with one server: open browser tabs, waiting jobs and cached values are old.
    - settings and secrets before the code that reads them;
    - additions to the schema before the code that uses them, removals one release after the last use (`database-migration` skill);
@@ -25,6 +25,6 @@ Two questions come before every deploy: how will we notice within minutes that i
 7. **Check from the outside.** A green health check means that the process answers. See that the new version answers, and go once through the most important journey.
 8. **When a limit is crossed, go back first** and look for the cause afterwards. If the person agreed to this beforehand, do not wait for a second yes.
 
-For Kubernetes, with its defaults that surprise: `references/kubernetes.md`.
+Before a rollout on Kubernetes, read `references/kubernetes.md`; on Vercel, `references/vercel.md`.
 
 Done when the live version is the one you meant, the limits held for the agreed time, and the person knows what went out, what was checked, and when the flag and the old code will be removed.

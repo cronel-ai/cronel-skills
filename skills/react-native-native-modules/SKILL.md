@@ -3,7 +3,7 @@ name: react-native-native-modules
 description: Writes and repairs native modules and native views for React Native in Swift and Kotlin, with the right thread, clean-up and types. Use it when an app needs a platform feature no library covers, or when a module blocks the app, leaks, or is not found.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # React Native native modules
@@ -33,6 +33,7 @@ Traps:
 - "Module not found" right after you wrote it: the app was not built again. Native code does not arrive with a JavaScript reload, and Expo Go never contains it.
 - An event sent before JavaScript has loaded the module is lost. Offer a function that returns the current state as well.
 - Keep no `Activity` in a field. Ask for the current one when you need it, and handle `null`.
+- React Native may leave out views that only lay out their children, so a native parent gets other children than you wrote. Set `collapsable={false}` on each child, or `collapsableChildren={false}` on the parent.
 - Without its permission text in `Info.plist`, the call to a protected iOS resource fails and can crash the app.
 
 Done when the function works on both platforms in a release build, was called once with the permission denied, and twenty reloads or screen changes leave no second listener behind.

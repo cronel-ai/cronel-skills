@@ -3,7 +3,7 @@ name: react-native-performance
 description: Finds why a React Native app is slow, heavy or drops frames, starting from a number measured on a release build. Use it when a screen stutters, a list shows blank rows, the app starts slowly, or the bundle or the memory grows.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # React Native performance
@@ -38,6 +38,7 @@ A development build runs different JavaScript and can even turn a comparison aro
 Traps:
 
 - `useNativeDriver: true` works by default for layout properties such as `height` only since 0.89. Before that, animate `transform` and `opacity`.
+- Reading a shared value in an effect or a handler makes the JavaScript thread wait for the UI thread. Read it in an animated style or a worklet.
 - To zoom an image, animate `scale`, not its width and height.
 - `console.*` calls also run in release builds, including those of libraries.
 - A faster simulator proves nothing about a cheap Android phone.

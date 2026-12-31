@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Add swipe to archive to the message rows in our Expo app. The list still has to scroll.",
+    "The bottom sheet should follow my finger and snap into place when I let go.",
+    "After the upgrade to Reanimated 4 all our springs feel wrong and runOnJS shows warnings.",
+    "Make the header shrink while the user scrolls the profile screen in the React Native app."
+  ],
+  "stays_closed": [
+    "The product list in our React Native app gets slow and drops frames after a few hundred rows.",
+    "The dropdown on our website should open with a short fade."
+  ]
+}

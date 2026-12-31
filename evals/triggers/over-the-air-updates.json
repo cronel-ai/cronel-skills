@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Can we get this one-line fix to the people who already have our Expo app, without waiting for Apple?",
+    "The eas update from this morning breaks the checkout. Take it back.",
+    "I published to the preview channel an hour ago and my phone still shows the old version.",
+    "The rollout is at 10 percent and looks good. Give it to everybody."
+  ],
+  "stays_closed": [
+    "Submit version 2.4 to the App Store and Google Play.",
+    "Move the app from React Native 0.86 to 0.89."
+  ]
+}

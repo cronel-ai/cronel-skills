@@ -2,6 +2,20 @@
 
 The examples use Stripe. Other providers have the same cases under other names. Check the API version the project uses.
 
+## Fields that moved
+
+From Stripe API version `2025-03-31.basil` on, older examples break or quietly give `undefined`:
+
+```ts
+// wrong since basil: subscription.current_period_end, invoice.paid, invoice.payment_intent
+// right: each item has its period, and an invoice can have several payments
+const ends = subscription.items.data.map((item) => item.current_period_end);
+const isPaid = invoice.status === "paid";
+const { payments } = await stripe.invoices.retrieve(invoice.id, { expand: ["payments"] });
+```
+
+`charge` is gone from the invoice too, and `invoice` from the payment intent. A webhook endpoint has an API version of its own: look at both.
+
 ## Who has access
 
 Decide access in one function, from the stored subscription status, not in every screen:

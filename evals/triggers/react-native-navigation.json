@@ -2,7 +2,8 @@
   "opens": [
     "When I open an order from a push message and press back, the app closes. It should go to the list.",
     "Add a profile tab to our Expo Router app, only for people who are signed in.",
-    "Links to our site open the app in my build but not in the version from the Play Store."
+    "Links to our site open the app in my build but not in the version from the Play Store.",
+    "The filter sheet in our React Native app opens at full height, it should stop halfway."
   ],
   "stays_closed": [
     "Add a breadcrumb to our Next.js dashboard.",

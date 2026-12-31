@@ -18,3 +18,6 @@
 | `Rows.Err` tells an error from the end of the rows | https://pkg.go.dev/database/sql#Rows.Next | 1.27 | 2026-12-31 |
 | The race detector finds only races that run, and needs cgo | https://go.dev/doc/articles/race_detector | current | 2026-12-31 |
 | `uuid.New`, `uuid.NewV7`, `UUID.String` in the standard library | https://pkg.go.dev/uuid | 1.27 | 2026-12-31 |
+| `SetMaxOpenConns` is unlimited by default, two idle connections | https://pkg.go.dev/database/sql#DB.SetMaxOpenConns, https://pkg.go.dev/database/sql#DB.SetMaxIdleConns | 1.27 | 2026-12-31 |
+| `Shutdown`: serving returns at once, the program has to wait; hijacked connections; `RegisterOnShutdown` | https://pkg.go.dev/net/http#Server.Shutdown | 1.27 | 2026-12-31 |
+| `ReverseProxy.Director` deprecated in favour of `Rewrite` | https://go.dev/doc/go1.26 | 1.26 | 2026-12-31 |

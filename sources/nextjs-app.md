@@ -19,5 +19,6 @@
 | `redirect` and `notFound` throw | https://nextjs.org/docs/app/api-reference/functions/redirect , https://nextjs.org/docs/app/api-reference/functions/not-found | 16.5 | 2026-12-31 |
 | `useSearchParams` without Suspense stops the build | https://nextjs.org/docs/messages/missing-suspense-with-csr-bailout | 16.5 | 2026-12-31 |
 | Metadata is merged one level deep; `metadataBase`; streaming except for listed crawlers | https://nextjs.org/docs/app/api-reference/functions/generate-metadata , https://nextjs.org/docs/app/getting-started/metadata-and-og-images | 16.5 | 2026-12-31 |
+| A field that a page does not set is inherited from the layout, so also `alternates.canonical`; `'/'` becomes the address of the home page | https://nextjs.org/docs/app/api-reference/functions/generate-metadata#merging | 16.5 | 2026-12-31 |
 | `NEXT_PUBLIC_` is fixed at build time | https://nextjs.org/docs/app/guides/environment-variables | 16.5 | 2026-12-31 |
 | Cache is per server by default | https://nextjs.org/docs/app/guides/self-hosting | 16.5 | 2026-12-31 |

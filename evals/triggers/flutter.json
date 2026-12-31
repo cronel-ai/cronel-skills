@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Our pubspec.yaml app does not build for Android any more since I upgraded the SDK yesterday.",
+    "After the import change every tap on the list row throws a null check error, only in the release build.",
+    "Write a widget test for the login page. The one I have hangs at pumpAndSettle.",
+    "Add drag to reorder to this ReorderableListView and save the order."
+  ],
+  "stays_closed": [
+    "Bring our React Native app from 0.86 to 0.89.",
+    "Apple rejected the new version of the app. What do we answer?"
+  ]
+}

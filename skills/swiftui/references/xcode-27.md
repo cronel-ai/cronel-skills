@@ -35,7 +35,7 @@ The value from `init` counts only the first time this view appears. Later change
 
 | Message or sign | Reason | Repair |
 |---|---|---|
-| "variable used before being initialized" in `init` | State set before other properties | Change the order |
+| "variable used before being initialized" in `init` | State set before other properties | Remove the value from the declaration if there is one, then set the other properties first and the state last. Changing only the order leaves a value that is thrown away |
 | An `init` in an extension of the view cannot call `self.init(…)` any more | With private `@State`, the struct no longer gets its automatic private `init` | Write that `init` yourself |
 | Another property wrapper on an `@State` property fails | Both create the same hidden storage | Remove the other one |
 
@@ -52,7 +52,7 @@ A UIKit app without the scene life cycle does not start when it is built with th
 
 ## iPhone with changing sizes
 
-iPhone apps can change their size while they run. Do not read `UIScreen.main.bounds` and do not decide by device model. Use the size class, `containerRelativeFrame`, `ViewThatFits`, or a layout that adapts.
+iPhone apps can change their size while they run, most of all on the folding iPhone Duo (see `iphone-duo.md`). Do not read `UIScreen.main.bounds` and do not decide by device model. Use the size class, `containerRelativeFrame`, `ViewThatFits`, or a layout that adapts.
 
 ## New functions
 

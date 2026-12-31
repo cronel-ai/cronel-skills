@@ -3,7 +3,7 @@ name: clarify-request
 description: Turns an unclear request into a short statement of what will be built, with the assumptions written down and only the questions that change the work. Use it when a request can be read in more than one way, leaves out something you need, or is only one line long.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Clarify the request
@@ -22,7 +22,7 @@ Agents rarely misunderstand a request completely. They fill a gap with something
    - Either reading leads to the same work: forget it.
    - One reading is clearly more likely, and a wrong guess is cheap to change: choose it and write the assumption down.
    - A wrong guess costs a lot, or cannot be undone: ask.
-5. **Ask at most three questions, all at once.** Each one names the choices, says which you would take, and what depends on it. "Should deleted orders stay visible to the customer? I would hide them; keeping them needs one more column." Do not ask what the person cannot know, such as the name of a function.
+5. **Ask at most three questions, all at once.** Each one names the choices, says which you would take, and what depends on it. "Should deleted orders stay visible to the customer? I would hide them; keeping them needs one more column." Do not ask what the person cannot know, such as the name of a function. If more than three such gaps are left, it is a plan and not a request yet: say so, and use the `plan-interview` skill.
 6. **Go on with what does not depend on the answers.**
 
 If nobody can answer now, take the reading that is easiest to change later, and put the assumption at the top of your report.

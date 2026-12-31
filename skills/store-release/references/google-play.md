@@ -36,6 +36,12 @@ In "App content": privacy policy, ads, access for reviewers, target age, content
 
 The data safety form also covers what SDKs collect. Take the list of SDKs from the build, not from memory.
 
+## Texts
+
+App name 30 characters, short description 80, full description 4,000. Two to eight phone screenshots.
+
+In name and icon: no emoji, no words in capitals unless the brand is written so. Nowhere on the page: rankings ("#1"), prices and discounts, praise without a name, lists of keywords.
+
 ## Release
 
 1. **Know what the button does.** Once a change is approved, it goes live by itself unless managed publishing is on. For a release at a chosen time, turn that on first.

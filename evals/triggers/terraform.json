@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Rename this bucket in our .tf files without losing what is in it.",
+    "The plan says it will replace the production database. Is that right?",
+    "We want to stop managing the old load balancer in code, but it has to keep running.",
+    "The database password shows up in our state file. How do we get it out of there?"
+  ],
+  "stays_closed": [
+    "Bring the new version of the API to production tonight.",
+    "The pods never get scheduled because the cluster has no room."
+  ]
+}

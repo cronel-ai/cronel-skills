@@ -41,6 +41,8 @@ It lists goroutines that can never wake up again. It misses those blocked on som
 
 - `defer f(x)` evaluates `x` at once. Use a closure when the value is set later, for example to add to a named error result.
 - `fmt.Sprintf("%s:%d", host, port)` breaks for IPv6. Use `net.JoinHostPort`.
+- `Shutdown` does not close or wait for WebSockets and other hijacked connections. Register your own clean-up with `RegisterOnShutdown`.
+- `httputil.ReverseProxy.Director` is deprecated from 1.26: a client can make the proxy drop a header that `Director` added. Use `Rewrite`.
 - A map that is written by one goroutine and read by another is a race even when the keys differ.
 - `recover` works only in the goroutine that panicked. A panic in a goroutine you started ends the whole program.
 - The race detector needs cgo, and outside macOS a C compiler too. A slim CI image may lack both.
