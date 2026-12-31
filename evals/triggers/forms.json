@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Add a sign-up page with email, password and company name.",
+    "When saving fails, everything the user typed is gone.",
+    "Customers sometimes order twice because they press the button again."
+  ],
+  "stays_closed": [
+    "Can a screen reader user get through our checkout?",
+    "Show a skeleton while the dashboard loads."
+  ]
+}

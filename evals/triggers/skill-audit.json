@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "I found this skill with 200,000 installs, can I add it?",
+    "A colleague sent me a plugin for my agent. Is it safe?",
+    "There is an update for the review helper we installed from GitHub last month."
+  ],
+  "stays_closed": [
+    "Write a skill that formats our invoices.",
+    "Is this npm package still maintained?"
+  ]
+}

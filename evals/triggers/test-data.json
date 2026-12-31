@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Every test copies forty lines to create a customer. Can we do that better?",
+    "I changed one fixture and thirty unrelated tests broke.",
+    "Set up orders and users for these integration tests against Postgres."
+  ],
+  "stays_closed": [
+    "Fill the production database with the list of countries.",
+    "Check that these new tests would notice if the code were wrong."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "The order is saved but the invoice isn't, even though the service method has @Transactional. Why doesn't it roll back?",
+    "GET /customers takes 6 seconds and Hibernate prints hundreds of selects.",
+    "Move this service from Spring Boot 3.5 to 4 and fix the tests that break."
+  ],
+  "stays_closed": [
+    "The JavaScript build prints hundreds of warnings after the update.",
+    "Which index does this Postgres query need?"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Let three agents work on three issues in this repo at once without getting in each other's way.",
+    "I have to fix something on main, but my feature is half done and the dev server is running.",
+    "There are nine old checkouts next to this repo. Which ones can go?"
+  ],
+  "stays_closed": [
+    "Break this epic into tasks for the team.",
+    "Two workers pick up the same job from the queue."
+  ]
+}

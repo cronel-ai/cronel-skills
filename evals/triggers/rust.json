@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "The borrow checker won't let me push to this vec inside the loop. I put .clone() everywhere, is there a better way?",
+    "Our axum service freezes under load, I think it's the Mutex we hold in the handler.",
+    "Write a small crate that parses this file format and returns proper errors, no unwrap."
+  ],
+  "stays_closed": [
+    "Rename the crates table and move the data over without downtime.",
+    "Our Python service freezes under load. Find out why."
+  ]
+}

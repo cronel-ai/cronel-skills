@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Creating the PDF takes 40 seconds and the request times out, do it afterwards.",
+    "Every night at 2 we should email the open invoices.",
+    "Some customers got the welcome mail twice.",
+    "The import has been stuck since Friday and nobody noticed."
+  ],
+  "stays_closed": [
+    "Retry the call when the payment provider times out.",
+    "Two people edit the same document and one change gets lost."
+  ]
+}

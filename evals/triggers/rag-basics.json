@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Let people ask questions about our 4,000 help articles and get answers with links.",
+    "Our wiki assistant makes things up when the page doesn't exist.",
+    "The document chat never finds part numbers like KX-2041, even though they're in the PDF."
+  ],
+  "stays_closed": [
+    "Add a search box to the orders table.",
+    "Answer this question from the README."
+  ]
+}

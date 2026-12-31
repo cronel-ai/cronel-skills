@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "This function is 400 lines long. Split it up before we add the new case.",
+    "Pull the pricing rules out of the controller without changing anything for users.",
+    "Rename these modules so the names say what they do."
+  ],
+  "stays_closed": [
+    "Nobody dares to touch this old file, it has no tests at all.",
+    "Delete whatever is not used any more."
+  ]
+}

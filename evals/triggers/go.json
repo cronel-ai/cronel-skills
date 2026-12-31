@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Our API server's memory climbs all day and pprof shows thousands of blocked channel sends. Can you find out why?",
+    "Add a worker pool with errgroup that downloads these files in parallel and stops at the first error.",
+    "Why is err != nil here when my function returned nil? The function returns a *ValidationError."
+  ],
+  "stays_closed": [
+    "Our Node worker keeps losing jobs when it restarts.",
+    "Go through the pull request and tell me what's wrong with it."
+  ]
+}

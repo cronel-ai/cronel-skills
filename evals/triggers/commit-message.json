@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Commit this.",
+    "I have a day of mixed changes here, save them in sensible steps.",
+    "Write the message for what is staged."
+  ],
+  "stays_closed": [
+    "Open a pull request for this branch.",
+    "Write the notes for customers about version 3."
+  ]
+}

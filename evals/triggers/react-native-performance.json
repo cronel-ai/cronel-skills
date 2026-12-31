@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "The chat screen in our React Native app drops frames when I scroll on a cheap Samsung.",
+    "Our Expo app takes six seconds to show the first screen. Make it faster.",
+    "FlashList shows the wrong heart as liked after I scroll down and back up."
+  ],
+  "stays_closed": [
+    "Our Next.js landing page has a bad LCP score.",
+    "Move the app from React Native 0.86 to 0.89."
+  ]
+}

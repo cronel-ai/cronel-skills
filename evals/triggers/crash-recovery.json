@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "If the server restarts during the nightly export we end up with half a file.",
+    "Make the migration script safe to run again after it was killed.",
+    "What happens if we deploy while an order is being processed?"
+  ],
+  "stays_closed": [
+    "Set up a nightly job that sends the invoices.",
+    "My last session was interrupted. Pick up where it stopped."
+  ]
+}

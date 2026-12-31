@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Add a search box that filters customers by what is typed in.",
+    "The user can choose which file to download. Is that safe?",
+    "Run a system command with the name the visitor enters."
+  ],
+  "stays_closed": [
+    "Build the password reset flow.",
+    "Someone committed our API key, what now?"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "The worker's memory climbs all day until it gets killed.",
+    "The request to the bank's API sometimes hangs for ever.",
+    "I'm adding an in-memory cache for the exchange rates. What should I watch out for?"
+  ],
+  "stays_closed": [
+    "The product list takes four seconds to load, make it faster.",
+    "Which HTTP cache headers should I send for the images?"
+  ]
+}

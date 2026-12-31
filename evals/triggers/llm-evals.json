@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "I rewrote the system prompt of our support bot. How do I know it's really better?",
+    "The summaries are sometimes wrong. Can we measure how often before we switch models?",
+    "Set up a check in CI for the feature that writes product texts with a language model."
+  ],
+  "stays_closed": [
+    "Our unit tests fail one time in ten.",
+    "The token bill doubled this month. Why?"
+  ]
+}

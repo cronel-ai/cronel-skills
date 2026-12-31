@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Write a CLI for our staging environments that the coding agents can use safely.",
+    "The agent calls our cleanup script with the wrong folder half of the time. Make that harder to get wrong.",
+    "Review these function definitions for our support assistant before we ship them."
+  ],
+  "stays_closed": [
+    "Which authorization flow does our remote MCP endpoint need?",
+    "This bash script fails when a file name has a space."
+  ]
+}

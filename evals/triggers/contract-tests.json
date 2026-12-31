@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "The mobile app crashed because the backend renamed a field, and all tests were green. How do we stop that?",
+    "Can I add a new status to the order event without breaking the services that read it?",
+    "Check automatically that our web client and the billing service still understand each other."
+  ],
+  "stays_closed": [
+    "Design the endpoints for the new booking feature.",
+    "Click through the checkout in a browser and test it."
+  ]
+}

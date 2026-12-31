@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "This works but it feels like way too much code for what it does. Can you slim it down?",
+    "There are three wrappers around one fetch call here. Do we really need them?",
+    "Go over what you just wrote and take out anything I didn't ask for."
+  ],
+  "stays_closed": [
+    "Split this 900-line file into modules, the way the rest of the app is organised.",
+    "Find out which exports nobody uses any more and remove them."
+  ]
+}

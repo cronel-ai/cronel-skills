@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Can someone who uses only the keyboard get through the new checkout?",
+    "We got a complaint from a customer who is blind. Look at the sign-up screen.",
+    "I changed the colours of the buttons, is the text still readable enough?"
+  ],
+  "stays_closed": [
+    "The page takes six seconds to load on a phone.",
+    "Make this screen look like the rest of our product."
+  ]
+}

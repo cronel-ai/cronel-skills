@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Add an endpoint so partners can fetch their invoices.",
+    "How should the function look that other teams will call for exchange rates?",
+    "I need to change what /orders returns, three apps use it."
+  ],
+  "stays_closed": [
+    "Make the orders query faster.",
+    "Our two services disagree about a field since the last release. Add a test that catches it."
+  ]
+}

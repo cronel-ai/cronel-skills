@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Let users add a profile picture.",
+    "Videos over 200 MB always fail at the end.",
+    "Customers should attach contracts as PDF and only their team may open them.",
+    "Import a zip with product photos."
+  ],
+  "stays_closed": [
+    "The images on the landing page load slowly.",
+    "Show an error under the field when the email is not valid."
+  ]
+}

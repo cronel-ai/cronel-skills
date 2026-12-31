@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Write a backup.sh that dumps the folder and deletes copies older than 30 days.",
+    "This deploy script passes on my Mac but dies in CI on Ubuntu.",
+    "The pre-commit hook says it succeeded even though the lint step failed."
+  ],
+  "stays_closed": [
+    "Cut the time our GitHub Actions workflow takes.",
+    "Is it safe to run git reset --hard here?"
+  ]
+}

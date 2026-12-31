@@ -1,0 +1,15 @@
+name: A skill is missing
+description: Your agent keeps getting something wrong, and no skill here helps.
+labels: [new skill]
+body:
+  - type: textarea
+    id: task
+    attributes: {label: What did you ask the agent to do?}
+    validations: {required: true}
+  - type: textarea
+    id: mistake
+    attributes: {label: What did it do wrong?, description: One real example. Remove names, keys and private code.}
+    validations: {required: true}
+  - type: textarea
+    id: right
+    attributes: {label: What would have been right?, description: Where did you learn it? A link helps.}

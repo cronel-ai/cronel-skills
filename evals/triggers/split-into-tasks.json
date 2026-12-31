@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Turn this spec into tickets that three of us can work on in parallel.",
+    "This is too big for one pull request, how do we cut it up?",
+    "Plan the steps for moving our app from sessions to accounts with teams."
+  ],
+  "stays_closed": [
+    "What exactly should happen when an invitation has expired?",
+    "Commit these changes in sensible pieces."
+  ]
+}

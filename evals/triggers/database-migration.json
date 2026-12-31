@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Split the name column into first and last name, we can't take the site down.",
+    "Add a required column to the orders table in production.",
+    "Remove the old status field from the users table."
+  ],
+  "stays_closed": [
+    "This report takes a minute, the table has no index on date.",
+    "Which database should we choose for this project?"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Build an assistant that reads the support inbox and answers or refunds on its own.",
+    "Our bot summarises web pages, can a page trick it into doing something?",
+    "Let the agent search the customer's documents and send emails for them."
+  ],
+  "stays_closed": [
+    "Escape user input in our SQL queries.",
+    "The answers of our chatbot are often wrong, how do we measure that?"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Does the payment library we use already retry failed requests? Find out before you add your own.",
+    "Integrate their shipping API. I'm not sure the docs I have are still current.",
+    "What is the right way to do this in the version we have installed?"
+  ],
+  "stays_closed": [
+    "Which folder in this repository holds the billing code?",
+    "Try two rough versions of the board so I can see which feels better."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Put this branch up for review and write the description.",
+    "My branch has 2,000 changed lines and nobody wants to look at it.",
+    "The checks on my PR are red, get it ready to merge."
+  ],
+  "stays_closed": [
+    "Review Mert's PR and tell me if it is safe.",
+    "Write a commit message for the staged files."
+  ]
+}

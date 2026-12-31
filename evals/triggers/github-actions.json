@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Set up CI on GitHub that runs our tests for every pull request.",
+    "Our workflow takes 18 minutes and most of it is npm install.",
+    "We want to run checks on PRs from outside contributors, and one step needs an API key. Is that safe?"
+  ],
+  "stays_closed": [
+    "Roll the new version out to production tonight.",
+    "The login test fails one time in ten on CI. Find out why."
+  ]
+}

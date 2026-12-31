@@ -1,0 +1,16 @@
+name: A rule is wrong or out of date
+description: A sentence in a skill is not true, or no longer true.
+labels: [correction]
+body:
+  - type: input
+    id: skill
+    attributes: {label: Which skill?, placeholder: postgres-queries}
+    validations: {required: true}
+  - type: textarea
+    id: sentence
+    attributes: {label: Which sentence?, description: Copy it here.}
+    validations: {required: true}
+  - type: textarea
+    id: truth
+    attributes: {label: What is true instead?, description: With a link to a source or a small example. Name the version it applies to.}
+    validations: {required: true}

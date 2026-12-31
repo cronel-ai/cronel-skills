@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Before we build the file sharing feature, what could go wrong with it?",
+    "We're adding an admin panel that can log in as any customer. Think it through first.",
+    "What are the biggest security risks in our plan for the partner API?"
+  ],
+  "stays_closed": [
+    "Check this endpoint for SQL injection.",
+    "Update the packages with known security holes."
+  ]
+}

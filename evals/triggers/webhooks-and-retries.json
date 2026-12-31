@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Handle the event that GitHub sends us when a pull request is merged.",
+    "Signature verification fails only in production, the payload looks right.",
+    "Sometimes the shipping API times out and then we have two parcels for one order.",
+    "Our server was down for two hours last night, did we lose any events?"
+  ],
+  "stays_closed": [
+    "The nightly report did not run yesterday.",
+    "Design the REST endpoints for our new orders API."
+  ]
+}

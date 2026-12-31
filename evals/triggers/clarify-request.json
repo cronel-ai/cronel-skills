@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Add an export to the reports page.",
+    "Users should be able to delete their account.",
+    "Make the notifications smarter, you know what I mean."
+  ],
+  "stays_closed": [
+    "Here is the full spec with acceptance criteria, please split it into tickets.",
+    "Why does the export button throw an error?"
+  ]
+}

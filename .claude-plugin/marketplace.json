@@ -1,0 +1,223 @@
+{
+  "name": "cronel-skills",
+  "owner": {
+    "name": "Cronel",
+    "url": "https://github.com/cronel-ai/cronel-skills"
+  },
+  "description": "93 skills for coding agents, in 12 bundles.",
+  "plugins": [
+    {
+      "name": "before-you-start",
+      "description": "Understand the request, the rules and the code before changing anything.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/clarify-request",
+        "./skills/rules-checklist",
+        "./skills/repo-map",
+        "./skills/write-spec",
+        "./skills/split-into-tasks",
+        "./skills/research-first",
+        "./skills/decision-record",
+        "./skills/quick-prototype"
+      ]
+    },
+    {
+      "name": "honest-and-safe-work",
+      "description": "Finish what was asked, prove it, and do not break anything on the way.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/prove-it-works",
+        "./skills/stay-in-scope",
+        "./skills/safe-commands",
+        "./skills/overnight-run",
+        "./skills/unstick",
+        "./skills/resume-work",
+        "./skills/honest-handoff"
+      ]
+    },
+    {
+      "name": "testing",
+      "description": "Tests that fail when the code is wrong.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/test-first",
+        "./skills/test-that-can-fail",
+        "./skills/browser-tests",
+        "./skills/flaky-tests",
+        "./skills/edge-cases",
+        "./skills/test-data",
+        "./skills/contract-tests"
+      ]
+    },
+    {
+      "name": "code-quality",
+      "description": "Review, simplify and change code that others depend on.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/code-review",
+        "./skills/refactoring",
+        "./skills/simplify-code",
+        "./skills/review-feedback",
+        "./skills/legacy-code",
+        "./skills/docs-match-code",
+        "./skills/dead-code"
+      ]
+    },
+    {
+      "name": "errors-and-resilience",
+      "description": "Find the cause, and keep working when something fails.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/debugging",
+        "./skills/performance-investigation",
+        "./skills/error-handling",
+        "./skills/concurrency-check",
+        "./skills/crash-recovery",
+        "./skills/logs-and-metrics",
+        "./skills/memory-and-timeouts",
+        "./skills/incident-response"
+      ]
+    },
+    {
+      "name": "security",
+      "description": "Keep attackers, leaks and bad packages out.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/secure-coding",
+        "./skills/dependency-update",
+        "./skills/skill-audit",
+        "./skills/auth-and-sessions",
+        "./skills/secrets-hygiene",
+        "./skills/prompt-injection",
+        "./skills/privacy-basics",
+        "./skills/threat-model"
+      ]
+    },
+    {
+      "name": "backend-and-data",
+      "description": "Interfaces, databases, queues and money.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/api-design",
+        "./skills/database-migration",
+        "./skills/postgres-queries",
+        "./skills/webhooks-and-retries",
+        "./skills/payments",
+        "./skills/background-jobs",
+        "./skills/caching",
+        "./skills/file-uploads"
+      ]
+    },
+    {
+      "name": "frontend",
+      "description": "Screens that fit the product and work for everyone.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/accessibility-check",
+        "./skills/match-the-design",
+        "./skills/screen-states",
+        "./skills/react-patterns",
+        "./skills/forms",
+        "./skills/nextjs-app",
+        "./skills/web-performance",
+        "./skills/translations"
+      ]
+    },
+    {
+      "name": "mobile",
+      "description": "React Native first, then native iOS and Android.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/react-native-performance",
+        "./skills/react-native-upgrade",
+        "./skills/react-native-testing",
+        "./skills/react-native-native-modules",
+        "./skills/react-native-navigation",
+        "./skills/store-release",
+        "./skills/offline-sync",
+        "./skills/swiftui",
+        "./skills/kotlin-compose"
+      ]
+    },
+    {
+      "name": "languages",
+      "description": "The traps of each language that agents still fall into.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/typescript",
+        "./skills/python",
+        "./skills/shell-scripts",
+        "./skills/go",
+        "./skills/rust",
+        "./skills/java-spring",
+        "./skills/dotnet",
+        "./skills/swift"
+      ]
+    },
+    {
+      "name": "git-and-release",
+      "description": "From the commit to a release you can take back.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/commit-message",
+        "./skills/pull-request",
+        "./skills/merge-conflicts",
+        "./skills/github-actions",
+        "./skills/docker-image",
+        "./skills/safe-deploy",
+        "./skills/release-notes",
+        "./skills/parallel-worktrees"
+      ]
+    },
+    {
+      "name": "agents-and-ai",
+      "description": "Set up coding agents and build features that use a language model.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "license": "MIT",
+      "skills": [
+        "./skills/write-agents-md",
+        "./skills/write-a-skill",
+        "./skills/mcp-server",
+        "./skills/tool-design",
+        "./skills/llm-evals",
+        "./skills/rag-basics",
+        "./skills/llm-cost"
+      ]
+    }
+  ]
+}

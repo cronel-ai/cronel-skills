@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Fix the typo in the invoice header, nothing else please.",
+    "Last time you reformatted the whole file. Just correct the date bug.",
+    "Change the timeout in the shared client, other teams use that file."
+  ],
+  "stays_closed": [
+    "Clean up this module, it has grown too complicated.",
+    "The request is vague, what do you think they want?"
+  ]
+}

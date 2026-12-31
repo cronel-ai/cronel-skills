@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Drivers lose signal all the time. They should be able to fill in the form anyway and have it sent later.",
+    "After the train tunnel my note was there twice.",
+    "Two people edited the same task without internet and one edit disappeared."
+  ],
+  "stays_closed": [
+    "Make the API answers faster with a cache.",
+    "The webhook from our payment provider sometimes arrives twice."
+  ]
+}

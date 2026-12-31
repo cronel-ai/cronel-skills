@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Expose the iPhone's NFC reader to our React Native code.",
+    "Our Swift function called from JavaScript freezes the whole app while it hashes a big file.",
+    "TurboModuleRegistry.getEnforcing says 'Battery' could not be found on Android."
+  ],
+  "stays_closed": [
+    "Write a pure SwiftUI settings screen for our Mac app.",
+    "Update React Native and all native libraries to the latest version."
+  ]
+}

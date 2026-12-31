@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Bring my branch up to date with main, git says CONFLICT in six files.",
+    "I'm in the middle of a rebase and package-lock.json is full of <<<<<<< lines.",
+    "After yesterday's merge Can's changes to the header are gone. What happened?"
+  ],
+  "stays_closed": [
+    "Two people update the same row at once and one change is lost.",
+    "Write a commit message for this change."
+  ]
+}

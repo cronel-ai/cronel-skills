@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "The orders list takes nine seconds in production but it's instant on my machine.",
+    "Add an index so the search by customer email gets faster.",
+    "Page through the events table, it has about 40 million rows."
+  ],
+  "stays_closed": [
+    "Rename the column user_name to login without taking the site down.",
+    "The React list stutters when I scroll."
+  ]
+}

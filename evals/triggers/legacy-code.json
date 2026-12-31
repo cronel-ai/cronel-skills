@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "I have to change the VAT rounding in this 2011 billing script. There isn't a single test.",
+    "Nobody knows how this module works and the person who wrote it has left. We need one more export format.",
+    "Add a discount type to this huge function without breaking what's there."
+  ],
+  "stays_closed": [
+    "Is anyone still using the old import script, or can we delete it?",
+    "Write the test for the new coupon rule first, then build it."
+  ]
+}

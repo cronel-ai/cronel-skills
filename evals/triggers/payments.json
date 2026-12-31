@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Add a monthly and a yearly plan with a 14 day trial.",
+    "Customers in Chile were charged the wrong amount.",
+    "When the card fails at renewal, people keep access forever.",
+    "Support needs a button to give part of the money back."
+  ],
+  "stays_closed": [
+    "Show prices with a comma instead of a dot for German users.",
+    "Make the pricing page look like the design."
+  ]
+}

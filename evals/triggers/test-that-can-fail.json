@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Everything is green but customers still hit the bug. Are our tests any good?",
+    "You wrote twelve tests and all of them passed right away. I don't trust that.",
+    "Check that the new tests would really notice if someone broke the discount rule."
+  ],
+  "stays_closed": [
+    "Build the discount rule test-first.",
+    "This test passes on my machine and fails in CI every few runs."
+  ]
+}

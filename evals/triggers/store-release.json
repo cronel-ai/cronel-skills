@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Get version 2.4 of our app ready for the App Store and Google Play.",
+    "Apple rejected our update because of guideline 2.1. What now?",
+    "Play Console says this versionCode was already used."
+  ],
+  "stays_closed": [
+    "Deploy the new API version to production.",
+    "Write the notes that tell our users what is new in 2.4."
+  ]
+}

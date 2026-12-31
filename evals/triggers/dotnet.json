@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Our ASP.NET Core API stops answering when traffic peaks, CPU is low though.",
+    "I get 'A second operation was started on this context instance' from Entity Framework sometimes.",
+    "Add an endpoint in C# that calls the shipping service and saves the result."
+  ],
+  "stays_closed": [
+    "Our Spring service stops answering when traffic peaks.",
+    "Write the text for a page about our network."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Move us to the new major version of the date library.",
+    "The security scan complains about an old package, bring it up to date.",
+    "Can we add a package for drawing charts?"
+  ],
+  "stays_closed": [
+    "Upgrade the app to the newest React Native.",
+    "Which parts of our code does nobody use any more?"
+  ]
+}

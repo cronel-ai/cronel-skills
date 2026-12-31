@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "I renamed the --out flag to --target. Is that mentioned anywhere else?",
+    "The setup steps in the README don't work any more, fix them.",
+    "Before I commit: did my change make any comments wrong?"
+  ],
+  "stays_closed": [
+    "Write the release notes for version 2.4.",
+    "Write an architecture overview for new developers."
+  ]
+}

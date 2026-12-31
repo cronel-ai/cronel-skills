@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Can we delete the old report endpoint? I think nobody calls it.",
+    "The linter lists 40 unused exports. Clean them up.",
+    "Remove everything that's left of the beta sign-up flow."
+  ],
+  "stays_closed": [
+    "This function is too complicated, make it shorter.",
+    "Drop the legacy_id column from the orders table."
+  ]
+}

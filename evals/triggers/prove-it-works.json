@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Is the login fix really finished? Make sure before you tell me it's done.",
+    "You said it worked last time and it didn't. Show me that it works now.",
+    "Finish the export feature and confirm everything is passing."
+  ],
+  "stays_closed": [
+    "Write the failing test for the discount rule first, then build it.",
+    "Review Ayla's branch and tell me what is wrong with it."
+  ]
+}

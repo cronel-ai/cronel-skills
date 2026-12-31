@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Sometimes a customer gets charged twice when they double-click pay.",
+    "Two people booked the same seat at the same moment. How can that happen?",
+    "I put a lock around the token refresh. Is it right?"
+  ],
+  "stays_closed": [
+    "This test fails about once in twenty runs on CI.",
+    "Run these six independent downloads in parallel to make it faster."
+  ]
+}

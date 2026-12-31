@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Our AGENTS.md is 600 lines long and nobody knows what's in it. Clean it up.",
+    "Set up a CLAUDE.md for this repo.",
+    "The agent keeps running the whole test suite and editing generated files. How do we make it stop for good?"
+  ],
+  "stays_closed": [
+    "Write a README that explains the project to new users.",
+    "Which folders in this repo do what?"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Ship the new billing code to production.",
+    "In which order do I bring out the new column, the backend and the app so nothing breaks?",
+    "Last release took the site down for ten minutes. Plan the next one better."
+  ],
+  "stays_closed": [
+    "The site is down right now, half of the requests fail.",
+    "Write the text about version 3 for our customers."
+  ]
+}

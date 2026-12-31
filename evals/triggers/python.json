@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Our FastAPI app hangs for everyone while one report is generated.",
+    "pip says error: externally-managed-environment, how do I install this?",
+    "The nightly job is off by one hour since the clocks changed, it uses datetime.now()."
+  ],
+  "stays_closed": [
+    "Write a small bash script that renames these files.",
+    "This SQL report takes a minute to load."
+  ]
+}

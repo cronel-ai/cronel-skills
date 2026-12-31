@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "The checkout test is red about once a day on CI and green when I press re-run. Why?",
+    "This spec passes on its own but fails when I run the whole suite.",
+    "Our build is a lottery because of two unreliable tests. Sort them out."
+  ],
+  "stays_closed": [
+    "This test has been failing since yesterday's merge, on every run.",
+    "The test suite takes 25 minutes. Make it faster."
+  ]
+}

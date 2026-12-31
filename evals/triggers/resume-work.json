@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "The power went out in the middle of it. Carry on from where you were.",
+    "Selin left, her branch is half done. Can you take it over?",
+    "We started this last week, I don't remember how far we got."
+  ],
+  "stays_closed": [
+    "Hand this over to the night team with a proper note.",
+    "Show me what this repository does, I've never seen it."
+  ]
+}

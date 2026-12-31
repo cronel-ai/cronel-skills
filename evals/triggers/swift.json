@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Xcode says 'Sending self risks causing data races' in my download manager. What's the right fix?",
+    "Our iOS sync class never gets deallocated. Find the retain cycle.",
+    "The image cache actor downloads the same picture twice when two callers ask at once."
+  ],
+  "stays_closed": [
+    "The list on the settings screen jumps when I scroll. Fix the view.",
+    "Upload the new iOS build to TestFlight."
+  ]
+}

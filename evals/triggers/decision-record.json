@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "We decided to go with a queue instead of cron. Write down why so we don't argue about it again.",
+    "Why did we choose this database? Nobody remembers.",
+    "We're reversing the choice we made in spring about the mobile framework, note it properly."
+  ],
+  "stays_closed": [
+    "Write the changelog for version 2.4.",
+    "Compare these two libraries for me quickly."
+  ]
+}

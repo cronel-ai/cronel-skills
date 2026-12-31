@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "I save the post and the list still shows the old title until I redeploy.",
+    "It works with next dev but next build fails with a prerender error.",
+    "Add a settings page under app/ with a form that calls a server action."
+  ],
+  "stays_closed": [
+    "This Vite dashboard re-renders the whole table when I type.",
+    "Set up a queue for sending the invoices at night."
+  ]
+}

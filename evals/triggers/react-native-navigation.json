@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "When I open an order from a push message and press back, the app closes. It should go to the list.",
+    "Add a profile tab to our Expo Router app, only for people who are signed in.",
+    "Links to our site open the app in my build but not in the version from the Play Store."
+  ],
+  "stays_closed": [
+    "Add a breadcrumb to our Next.js dashboard.",
+    "The transition between two screens drops frames, find out why."
+  ]
+}

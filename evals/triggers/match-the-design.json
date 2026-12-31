@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Add a billing page to our dashboard.",
+    "This dialog looks like it came from another app.",
+    "The page you made looks like every other AI site, make it look like ours."
+  ],
+  "stays_closed": [
+    "Is the contrast of our buttons high enough for the accessibility rules?",
+    "The list is blank when the request fails."
+  ]
+}

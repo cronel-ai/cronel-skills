@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "I'm not sure dragging cards on a phone will feel right. Can we try it before we commit?",
+    "Would a local model be fast enough for this? Hack something together to find out.",
+    "Show me two rough directions for the dashboard."
+  ],
+  "stays_closed": [
+    "Build the dashboard from the approved design.",
+    "Look up whether the API supports bulk updates."
+  ]
+}

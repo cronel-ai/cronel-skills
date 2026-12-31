@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Building the report takes four minutes. It has to be under one.",
+    "The import eats all the memory on large files.",
+    "Why did the server get slower after the last release?"
+  ],
+  "stays_closed": [
+    "The home page gets a bad score for loading in the browser report.",
+    "The search query scans the whole table."
+  ]
+}

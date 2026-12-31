@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "My disk is full, get rid of the old build folders.",
+    "The branch is a mess, force push the cleaned-up version.",
+    "Delete the test customers from the database."
+  ],
+  "stays_closed": [
+    "Write a script that renames all photos by date.",
+    "Which files changed since yesterday?"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "I'm going to bed. Work through the backlog and tell me tomorrow what you got done.",
+    "I'll be offline all weekend, here are twelve tasks.",
+    "Keep going on your own until the migration is finished, I can't answer until the morning."
+  ],
+  "stays_closed": [
+    "Set up a job that sends the report every night at two.",
+    "Continue where you stopped yesterday."
+  ]
+}

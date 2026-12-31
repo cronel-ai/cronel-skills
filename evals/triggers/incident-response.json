@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "The shop has been returning 500s since the release ten minutes ago!",
+    "Customers can see other people's invoices. What do we do now?",
+    "Checkout is down. Help me sort this out and tell the team."
+  ],
+  "stays_closed": [
+    "How do I roll this feature out to 5% of the users first?",
+    "This unit test started failing after my change."
+  ]
+}

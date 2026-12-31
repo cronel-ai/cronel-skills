@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Version 2.0 goes out on Monday. Write what is new for our customers.",
+    "Update the changelog with everything since 1.4.",
+    "I need the \"What's New\" text for the App Store and Google Play."
+  ],
+  "stays_closed": [
+    "Describe this branch for the reviewer.",
+    "Update the README, it still shows the old command."
+  ]
+}

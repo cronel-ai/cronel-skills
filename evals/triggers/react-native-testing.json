@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Write tests for the checkout screen of our Expo app.",
+    "After updating the testing library every mobile test says it cannot find the element.",
+    "Check on the simulator that the new onboarding really works and show me."
+  ],
+  "stays_closed": [
+    "Add Playwright tests for the admin website.",
+    "The mobile list stutters when I scroll."
+  ]
+}

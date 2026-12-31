@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Deniz left eleven comments on my pull request, please deal with them.",
+    "The review bot says there's a null problem in the parser. Is it right?",
+    "Go through the open threads and tell me which ones we should push back on."
+  ],
+  "stays_closed": [
+    "Review Ayla's branch and tell me what is wrong with it.",
+    "Write the description for my pull request."
+  ]
+}

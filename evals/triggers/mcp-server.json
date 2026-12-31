@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "We want agents to search our orders and create refunds. Build the Model Context Protocol endpoint for it.",
+    "Our MCP tools return 40,000 tokens per call and the agent gets lost. Fix that.",
+    "Does our remote MCP endpoint handle sign-in correctly under the new spec?"
+  ],
+  "stays_closed": [
+    "Design the REST endpoints for orders and refunds.",
+    "Add a --json flag to our deploy script."
+  ]
+}

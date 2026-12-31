@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Move our app from React Native 0.79 to the newest one.",
+    "Bump Expo from SDK 55 to 58 and make sure both platforms still build.",
+    "Since I raised react-native to 0.89 the Android build fails in some C++ step."
+  ],
+  "stays_closed": [
+    "Update lodash, there is a security warning for it.",
+    "Submit the new version of the app to the App Store."
+  ]
+}

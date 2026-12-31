@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Build the discount rule. The acceptance criteria are in the ticket.",
+    "Fix this bug and make sure it can't come back.",
+    "Implement the parser step by step with tests."
+  ],
+  "stays_closed": [
+    "We have tests, but do they catch anything?",
+    "One test fails about every tenth run."
+  ]
+}

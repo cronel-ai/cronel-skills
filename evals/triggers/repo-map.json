@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "I just cloned this, what is where?",
+    "Give me an overview of this codebase before we start.",
+    "Where does this program begin and how is it organised?"
+  ],
+  "stays_closed": [
+    "Write a guide for agents who work on this project.",
+    "Find the bug in the parser."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Our product page gets a red LCP in PageSpeed Insights.",
+    "The text jumps down when the banner appears.",
+    "Clicking the filter feels stuck for half a second on my phone."
+  ],
+  "stays_closed": [
+    "The export endpoint needs 20 seconds to answer.",
+    "Scrolling the list in our React Native app stutters."
+  ]
+}

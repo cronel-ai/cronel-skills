@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "The checkout returns a 500 for some customers and I have no idea why.",
+    "Since yesterday the totals are wrong now and then.",
+    "The app crashes when I open the third tab. Find the cause."
+  ],
+  "stays_closed": [
+    "You have tried four fixes and we are back where we began.",
+    "The app is slow when the list is long."
+  ]
+}

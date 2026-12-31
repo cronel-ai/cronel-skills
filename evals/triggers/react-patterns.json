@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "When I click through the customers quickly, the details sometimes show the previous one.",
+    "The input loses focus after every letter I type.",
+    "Add a filter box to this list component."
+  ],
+  "stays_closed": [
+    "The landing page takes six seconds until the hero image shows.",
+    "The FlatList drops frames on Android."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Add the filter, but don't touch the shared table component and no new packages.",
+    "Follow our conventions this time. Last time you ignored half of the guide.",
+    "Move all the settings screens to the new layout; read CONTRIBUTING before you begin."
+  ],
+  "stays_closed": [
+    "Write a guide file for agents for this repository.",
+    "Which naming convention do most Go projects use?"
+  ]
+}

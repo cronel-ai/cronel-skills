@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "Add a delete my account button to the settings page.",
+    "Marketing wants a session recording tool on the site, can you add it?",
+    "A customer asks for all the data we have about them.",
+    "Add date of birth and phone number to the sign-up form."
+  ],
+  "stays_closed": [
+    "Someone could open another customer's invoice by changing the id.",
+    "Delete the unused columns from the users table without downtime."
+  ]
+}

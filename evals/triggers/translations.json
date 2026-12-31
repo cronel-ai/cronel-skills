@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Add German to the app, right now everything is in English.",
+    "It says '1 files selected', please fix that in all languages.",
+    "In Turkish the button says IPTAL instead of İPTAL."
+  ],
+  "stays_closed": [
+    "Rewrite this paragraph so it sounds friendlier.",
+    "Store the user's time zone in the database."
+  ]
+}

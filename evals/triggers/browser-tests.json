@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Write a Playwright test that signs up, adds a card and buys something.",
+    "Every time design touches the page, half of our e2e suite goes red. Make those tests sturdier.",
+    "Test in Chrome and Safari that a customer can cancel an order."
+  ],
+  "stays_closed": [
+    "Add unit tests for the discount calculation.",
+    "Check whether people can use the menu with only the keyboard."
+  ]
+}

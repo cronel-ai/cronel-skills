@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "The booking form works with my example. What could still go wrong with it?",
+    "Which unusual inputs should I try on this import function before we ship it?",
+    "Think about what happens to the reminder job when the clocks change or someone sends the same thing twice."
+  ],
+  "stays_closed": [
+    "Users get a 500 on the profile page. Find out why.",
+    "Write the acceptance criteria for the new export."
+  ]
+}

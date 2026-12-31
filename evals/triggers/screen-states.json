@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Build the invoices page, it loads the list from our API.",
+    "New customers see a completely white page after signing up.",
+    "When the server is down the app says I have no projects."
+  ],
+  "stays_closed": [
+    "Add retries with backoff to the payment client on the server.",
+    "Make the settings page look like the rest of the app."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Look over this branch before I merge it.",
+    "Is there anything wrong with my diff?",
+    "Check the payment change from last night for mistakes."
+  ],
+  "stays_closed": [
+    "Here are the reviewer's comments, please work through them.",
+    "Does this really work? Run it and show me."
+  ]
+}

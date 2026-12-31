@@ -1,0 +1,12 @@
+{
+  "opens": [
+    "The home page asks the database for the same list on every visit, can we keep it somewhere?",
+    "A customer says they saw someone else's name on their account page.",
+    "I changed the price but the site still shows the old one.",
+    "Which headers should we send for the JavaScript files and the HTML?"
+  ],
+  "stays_closed": [
+    "This SQL query needs six seconds, speed it up.",
+    "The app should work without a connection and sync later."
+  ]
+}

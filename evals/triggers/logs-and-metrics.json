@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "A customer reported a failed upload and I can't find anything about it in the logs.",
+    "Add monitoring to the invoice worker so we notice when it stops.",
+    "We get 60 alerts a day and everybody ignores them."
+  ],
+  "stays_closed": [
+    "The API is down right now, help.",
+    "Why is this endpoint slow?"
+  ]
+}

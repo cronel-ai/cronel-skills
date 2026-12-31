@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "The import says it finished but half of the rows are missing and there's nothing in the output.",
+    "Add a retry when the shipping service doesn't answer.",
+    "Users only see \"Something went wrong\". Make that better."
+  ],
+  "stays_closed": [
+    "The page crashes when I click save. Find out why.",
+    "Which alerts should we set up for the payment service?"
+  ]
+}

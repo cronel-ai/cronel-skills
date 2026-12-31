@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "I explain our release steps to the agent every week. Can we turn that into a SKILL.md?",
+    "This skill never gets picked up when I ask for a migration. Fix its description.",
+    "Is our logo-export skill worth keeping? Test it."
+  ],
+  "stays_closed": [
+    "Is this skill from the internet safe to install?",
+    "Shorten our AGENTS.md."
+  ]
+}

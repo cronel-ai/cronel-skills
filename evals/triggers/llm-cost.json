@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Our API bill for the assistant went from 200 to 1,900 dollars in a month. Find out why.",
+    "We want to classify 300,000 old tickets with a language model. What's the cheapest sensible way?",
+    "Prompt caching is on but cached tokens are always zero."
+  ],
+  "stays_closed": [
+    "Our cloud database costs too much.",
+    "Is the cheaper model good enough for our summaries? Build a test."
+  ]
+}

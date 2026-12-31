@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "Wrap up and tell me where things stand.",
+    "I need to give this to Mert tomorrow. Write him what he has to know.",
+    "Give me a status for the team channel, they think it's finished."
+  ],
+  "stays_closed": [
+    "Make sure the fix works before you say anything.",
+    "Write release notes for our customers."
+  ]
+}

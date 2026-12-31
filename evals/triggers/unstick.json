@@ -1,0 +1,11 @@
+{
+  "opens": [
+    "You've tried this four times now and the build still fails with the same message.",
+    "Every time you fix one test another one breaks.",
+    "This was supposed to take twenty minutes. What is going on?"
+  ],
+  "stays_closed": [
+    "The checkout returns a 500 for some customers, find out why.",
+    "Pick up the task that Deniz left unfinished."
+  ]
+}
